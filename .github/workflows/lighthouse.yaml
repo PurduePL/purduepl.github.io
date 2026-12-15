@@ -24,7 +24,7 @@ jobs:
         run: bundle exec jekyll build --drafts
 
       - name: Audit with Lighthouse
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           configPath: .github/lighthouse/lighthouserc.json
           uploadArtifacts: true
@@ -46,7 +46,7 @@ jobs:
         run: bundle exec jekyll build --drafts
 
       - name: Audit with Lighthouse
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           configPath: .github/lighthouse/lighthouserc-mobile.json
           uploadArtifacts: true
