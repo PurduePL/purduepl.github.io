@@ -505,7 +505,7 @@ ul.photo-list a {
   position: relative;
 }
 
-ul.photo-list a .photo-caption {
+ul.photo-list .photo-caption {
   background-color: rgba(30, 0, 45, .65);
   bottom: 0;
   color: #fff;
