@@ -249,21 +249,6 @@ li {
   padding: .5em 0
 }
 
-div#research-container p {
-  font-size: .75em;
-  margin-bottom: 0;
-  padding-left: 1.25em;
-  padding-right: .75em;
-  text-align: justify
-}
-
-div#research-container li {
-  font-size: .75em;
-  margin-left: 1.25em;
-  padding: .1em 0;
-  text-align: left
-}
-
 h4 {
   color: #71315a
 }
@@ -456,10 +441,11 @@ div.purpl-nav {
   margin-right: auto;
   margin-bottom: 0;
   padding: 10px 0;
-  text-align: center;
   z-index: 10;
-  overflow: auto;
-  white-space: nowrap;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
 }
 
 div.purpl-nav a.button {
@@ -738,4 +724,178 @@ div.wrapper h1 {
 div#courses-table table th,
 div#courses-table table td {
   padding: 8px
+}
+
+/* Publications page */
+/* The rules below set display, which would otherwise beat the hidden attribute. */
+#publications-container [hidden] {
+  display: none;
+}
+.pub-intro {
+  font-size: 17px;
+  line-height: 1.5;
+}
+.pub-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin: 0.5em 0 1em;
+  font-size: 15px;
+}
+/* SIGPLAN / All venues: radio buttons drawn as one two-part switch. */
+.pub-toggle {
+  display: inline-flex;
+  border: 1px solid #b9a3c4;
+  border-radius: 6px;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.pub-toggle label {
+  position: relative;
+  cursor: pointer;
+}
+.pub-toggle label + label {
+  border-left: 1px solid #b9a3c4;
+}
+.pub-toggle input {
+  position: absolute;
+  opacity: 0;
+}
+.pub-toggle label:has(input) {
+  display: block;
+  padding: 5px 12px;
+  color: #592f51;
+  background: #fff;
+}
+.pub-toggle label:has(input:checked) {
+  background: #7a259a;
+  color: #fff;
+}
+.pub-toggle label:has(input:focus-visible) {
+  outline: 2px solid #270a38;
+  outline-offset: -3px;
+}
+.pub-filters select {
+  font: inherit;
+  padding: 5px 8px;
+  border: 1px solid #b9a3c4;
+  border-radius: 6px;
+  background: #fff;
+  color: #592f51;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.pub-year h2 {
+  color: #7a259a;
+  font-size: 1.2em;
+  margin: 1.2em 0 0.4em;
+}
+ol.pub-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+li.pub {
+  display: flex;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee5f1;
+  font-size: 16px;
+  line-height: 1.45;
+}
+li.pub .pub-venue {
+  /* Fits the six-letter names (OOPSLA, ASPLOS); longer ones wrap. */
+  flex: 0 0 4.8em;
+  font-size: 13px;
+  font-weight: 600;
+  color: #592f51;
+  overflow-wrap: anywhere;
+}
+li.pub .pub-body {
+  flex: 1;
+  min-width: 0;
+}
+li.pub .pub-title {
+  font-weight: 600;
+}
+li.pub .pub-authors {
+  display: block;
+  color: #4a4a4a;
+  font-size: 15px;
+}
+/* Color as well as weight: the site's font stack lands on AppleGothic on
+   macOS, which has no bold face. */
+li.pub .pub-faculty {
+  color: #7a259a;
+  font-weight: 700;
+}
+li.pub .pub-student {
+  text-decoration: underline;
+  text-decoration-color: #b9a3c4;
+  text-underline-offset: 2px;
+}
+li.pub .pub-links a {
+  font-size: 13px;
+  margin-right: 10px;
+}
+.pub-badge {
+  display: inline-block;
+  font-size: 12px;
+  padding: 1px 7px;
+  border-radius: 10px;
+  vertical-align: 1px;
+}
+/* Icons before PDF and artifact links. ACM's own badge image replaces the
+   artifact icon where ACM awarded it (see publications.html). */
+li.pub .pub-pdf::before,
+li.pub .pub-artifact::before {
+  content: "";
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-right: 3px;
+  vertical-align: -2px;
+  background: center / contain no-repeat;
+}
+li.pub .pub-pdf::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%237a259a' stroke-width='1.4' stroke-linejoin='round'%3E%3Cpath d='M3.5 1.5h6l3 3v10h-9z'/%3E%3Cpath d='M9.5 1.5v3h3'/%3E%3Cpath d='M5.5 8.5h5M5.5 11h5'/%3E%3C/svg%3E");
+}
+li.pub .pub-artifact::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%237a259a' stroke-width='1.4' stroke-linejoin='round'%3E%3Cpath d='M8 1.5l6 3v7l-6 3-6-3v-7z'/%3E%3Cpath d='M2 4.5l6 3 6-3M8 7.5v7'/%3E%3C/svg%3E");
+}
+li.pub .pub-artifact-acm::before {
+  display: none;
+}
+.pub-acm-badges {
+  display: inline-flex;
+  gap: 2px;
+  margin-right: 4px;
+  vertical-align: -5px;
+}
+.pub-acm-badges img {
+  width: 20px;
+  height: 20px;
+}
+.pub-award {
+  background: #fff3d6;
+  color: #7a5500;
+  border: 1px solid #e8cf8f;
+  margin-left: 6px;
+}
+@media only screen and (max-width: 700px) {
+  li.pub {
+    flex-direction: column;
+    gap: 2px;
+  }
+  li.pub .pub-venue {
+    flex: none;
+  }
 }
