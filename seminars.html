@@ -38,9 +38,9 @@ page_title: Seminars
         {% endif %}
       </td>
       <td>
-        {{ post.location }}
+        {% unless post.vc_link and post.location == "Zoom" %}{{ post.location }}{% endunless %}
         {% if post.vc_link %}
-        (<a href="{{ post.vc_link }}">join</a>)
+        <a class="zoom-badge" href="{{ post.vc_link }}" title="Join on Zoom">Zoom</a>
         {% endif %}
       </td>
     </tr>

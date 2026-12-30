@@ -701,7 +701,8 @@ div.wrapper h1 {
   background-color: #e4dce7
 }
 
-.invited-badge {
+.invited-badge,
+.zoom-badge {
   display: inline-block;
   background-color: #7a259a;
   color: #fff;
@@ -711,6 +712,24 @@ div.wrapper h1 {
   border-radius: 3px;
   vertical-align: middle;
   margin-left: 4px;
+}
+
+/* A link to the talk's Zoom room; outlined to set it apart from "Invited". */
+.zoom-badge {
+  background-color: #fff;
+  border: 1px solid #7a259a;
+  color: #7a259a;
+  margin-left: 0;
+}
+
+/* Talk pages set the details in larger text. */
+.abstract-header .zoom-badge {
+  font-size: 14px;
+}
+
+.zoom-badge:hover {
+  background-color: #7a259a;
+  color: #fff;
 }
 
 #seminar-schedule time,
