@@ -124,7 +124,6 @@ h1 {
   letter-spacing: .05em;
   margin-bottom: 0.5em;
   margin-top: 1em;
-  text-transform: uppercase;
   border-bottom: 2px solid #e0d4e6;
   padding-bottom: 0.3em;
 }
@@ -637,12 +636,6 @@ ul.photo-list a .photo-caption {
   right: 0;
   text-align: center;
   z-index: 100
-}
-
-
-div.cards-title h1,
-div.wrapper h1 {
-  text-transform: uppercase
 }
 
 #postdocs,
