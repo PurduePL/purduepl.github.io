@@ -509,14 +509,57 @@ div.content pre {
   max-width: 100%;
 }
 
-#joinus-info ul {
-  list-style: disc;
-  margin-left: 1.5em;
-  margin-bottom: 1em;
+/* Same text size as the front page; headings and spacing below scale with it. */
+#joinus-info {
+  font-size: 16px;
+  margin-bottom: 1.2em;
 }
 
+/* Headings set the spacing here, so drop the padding p and li have elsewhere;
+   otherwise the gap depends on whether a paragraph or a list is next to them. */
+#joinus-info p,
 #joinus-info li {
-  padding: 4px 0;
+  padding: 0;
+}
+
+#joinus-info h2 {
+  color: #5f1c7a;
+  font-size: 1.3em;
+  font-weight: 600;
+  margin: 1.4em 0 0.55em;
+  width: fit-content;
+  min-width: 50%;
+}
+
+/* Line under each heading: half the column, or the heading's width if longer. */
+#joinus-info h2::after {
+  content: "";
+  display: block;
+  height: 2px;
+  margin-top: 0.3em;
+  background: #b48cc4;
+}
+
+/* The site's font has no bold face on macOS, so thicken bold text a little. */
+#joinus-info strong {
+  -webkit-text-stroke: 0.4px currentColor;
+}
+
+#joinus-info ul {
+  list-style: disc;
+  margin: 0 0 0 1.2em;
+}
+
+#joinus-info p + p {
+  margin-top: 0.8em;
+}
+
+#joinus-info p + ul {
+  margin-top: 0.6em;
+}
+
+#joinus-info li + li {
+  margin-top: 0.4em;
 }
 
 div.seminar-footer {

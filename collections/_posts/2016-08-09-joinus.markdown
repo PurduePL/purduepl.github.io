@@ -4,16 +4,19 @@ title:  "Join Us"
 category: joinus
 ---
 
-## Get Connected
+PurPL is open to everyone in the Purdue community who shares our interest in programming languages, software engineering, or formal methods. If that sounds like you, you should come to one of our seminars! We meet most weeks during the spring and fall semesters, with a mix of talks from PurPL members and invited speakers. The seminar [schedule](/seminars.html) lists the times and locations of upcoming seminars, and checking out past talks will give you a taste of what we work on.
 
-- Subscribe to the PurPL mailing list by following the [instructions](https://service.purdue.edu/TDClient/32/Purdue/KB/ArticleDet?ID=515) (`name_of_list` is purpl) for up-to-date announcements on our weekly seminar series.
-- Join our Slack channel either via the Purdue CS Slack or through your ECE faculty's linked Slack connection.
+## Stay in Touch
 
-## Current Students
+For the latest news, [subscribe to the PurPL **mailing list**](https://lists.purdue.edu/scripts/wa.exe?SUBED1=purpl&A=1). We regularly announce upcoming seminars, social events like the annual PurPL BBQ, internship opportunities, and summer schools.
 
-- Attend our weekly [seminars](/seminars.html) — open to all students interested in programming languages.
+For water-cooler-style discussion about programming languages research, we have a [Slack channel, **#purpl**](https://csboilermakers.slack.com/). CS students can join the channel directly; everyone else can email [Professor Delaware](https://www.cs.purdue.edu/homes/bendy/) for an invitation.
 
-## Prospective Students
+PurPL seminars are held on our West Lafayette campus, but we usually include a **Zoom** option so that folks can join remotely. Check out the [schedule](/seminars.html) for more details.
 
-- Apply to the CS [graduate](https://www.cs.purdue.edu/graduate/index.html) or [undergraduate](https://www.cs.purdue.edu/future-students/index.html) program.
-- Apply to the ECE [graduate](https://engineering.purdue.edu/ECE/InfoFor/ProspectiveStudents) or [undergraduate](https://engineering.purdue.edu/ECE/InfoFor/ProspectiveStudents) program.
+## Become a Boilermaker
+
+PurPL includes undergraduates, graduate students, postdocs, and faculty from across Purdue, although most of our [members](/index.html#people) hail from either Computer Science (CS) or Electrical and Computer Engineering (ECE). If you're interested in joining either of those departments, you can check out:
+
+- **Graduate:** [CS graduate admissions](https://www.cs.purdue.edu/graduate/admission/index.html) or [ECE graduate admissions](https://engineering.purdue.edu/ECE/Academics/Graduates/Admissions)
+- **Undergraduate:** [CS for future students](https://www.cs.purdue.edu/future-students/index.html) or [ECE undergraduate programs](https://engineering.purdue.edu/ECE/Academics/Undergraduates)
