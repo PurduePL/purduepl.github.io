@@ -1,0 +1,7 @@
+---
+layout: post
+title: "PurPL at POPL'27"
+category: news
+---
+
+Several papers from PurPL will appear at [POPL 2027](https://popl27.sigplan.org/) and its affiliated workshops: [Let Functions Speak](https://popl27.sigplan.org/details/POPL-2027-popl-research-papers/1/Let-Functions-Speak-Lightweight-Parametric-Polymorphism-via-Domain-and-Range-Types), [Context Types](https://popl27.sigplan.org/details/POPL-2027-popl-research-papers/9/Context-Types-Bunched-Modalities-for-Unifying-Safety-and-Reachability), and [Efficient Meta-Synthesis](https://popl27.sigplan.org/details/POPL-2027-popl-research-papers/44/Efficient-Meta-Synthesis-for-Finite-Aspect-Checkable-Languages) at the main conference, and [Making Generator Coverage Explicit](https://popl27.sigplan.org/details/fpbt-2027-papers/5/Making-Generator-Coverage-Explicit) at [FPBT](https://popl27.sigplan.org/home/fpbt-2027). Congrats to Siyuan, Zhe, and Chentian!
