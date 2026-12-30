@@ -15,6 +15,10 @@ magick image.jpg -resize 120x120^ -gravity center -extent 120x120 image_small.jp
 cwebp -m 6 -q 80 -mt -af -progress image_small.jpg -o image_small.webp
 ```
 
+## Adding News
+
+Open an issue! We have a [template](https://github.com/PurduePL/purduepl.github.io/issues/new?template=NEWS_POST.yml) for news posts: give it a title, a date, and the text, which can include links. This automatically creates a pull request with the post, which appears on the front page once a maintainer merges it. To fix a post before then, edit the issue.
+
 ## Adding/Updating Publications
 
 Open an issue! We have a [template](https://github.com/PurduePL/purduepl.github.io/issues/new?template=PUBLICATION_LINK.yml) for adding a missing paper, fixing a wrong one, or linking an artifact, slides, a talk video, an award, or ACM badges.

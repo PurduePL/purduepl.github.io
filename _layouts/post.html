@@ -2,7 +2,7 @@
 layout: default
 ---
 <div class="container" id="joinus-container">
-  <h1 class="page-heading">{{ page.title }}</h1>
+  <h1 class="page-heading">{{ page.title | default: page.speaker }}</h1>
   <div class="prose">
 
     <div class="abstract-header">
@@ -18,9 +18,9 @@ layout: default
     </div>
 
     {% if page.youtube_embed %}
-    <center class="video-embed">
-      <iframe width="560" height="315" src="{{ page.youtube_embed }}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-    </center>
+    <div class="video-embed">
+      <iframe width="560" height="315" src="{{ page.youtube_embed }}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
     <h2>Abstract</h2> <!-- Only show "Abstract" header below a video embedding. -->
     {% endif %}
 

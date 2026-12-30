@@ -1,0 +1,8 @@
+{%- comment -%} One photo on the front page. Pass person. Only people with a website get a link. {%- endcomment -%}
+{%- assign person = include.person -%}
+<li>
+  {% if person.href %}<a href="{{ person.href }}">{% endif %}
+    <img src="{{ person.img | default: "assets/anonymous-avatar.webp" }}" alt="{{ person.title }}" width="120" height="120" loading="lazy" decoding="async" />
+    <span class="photo-caption">{{ person.title }}</span>
+  {% if person.href %}</a>{% endif %}
+</li>

@@ -22,7 +22,6 @@ layout: index
           {{ post.content }}
         </li>
         {% endfor %}
-        <li id="more" style="display:none"><a href="?more">See all News posts</a></li>
       </ul>
     </div>
     <p class="contribute">Have news to share? <a href="{{ new_issue }}?template=NEWS_POST.yml">Let us know!</a></p>
@@ -51,22 +50,7 @@ layout: index
       <h1 class="section-heading">Postdocs</h1>
       <ul class="photo-list">
         {% for postdoc in site.postdocs %}
-        <li>
-          {% if postdoc.href %}
-          <a href="{{ postdoc.href }}">
-            {% else %}
-            <a href="index.html">
-              {% endif %}
-
-              {% if postdoc.img %}
-              <img src="{{ postdoc.img }}" alt="{{ postdoc.title }}" width="120" height="120" loading="lazy" decoding="async" />
-              {% else %}
-              <img src="assets/anonymous-avatar.webp" alt="{{ postdoc.title }}" width="120" height="120" loading="lazy" decoding="async" />
-              {% endif %}
-
-              <span class="photo-caption">{{ postdoc.title }}</span>
-            </a>
-        </li>
+        {% include photo_card.html person=postdoc %}
         {% endfor %}
       </ul>
     </div>
@@ -77,22 +61,7 @@ layout: index
       <h1 class="section-heading">Grad Students</h1>
       <ul class="photo-list">
         {% for student in site.students %}
-        <li>
-          {% if student.href %}
-          <a href="{{ student.href }}">
-            {% else %}
-            <a href="index.html">
-              {% endif %}
-
-              {% if student.img %}
-              <img src="{{ student.img }}" alt="{{ student.title }}" width="120" height="120" loading="lazy" decoding="async" />
-              {% else %}
-              <img src="assets/anonymous-avatar.webp" alt="{{ student.title }}" width="120" height="120" loading="lazy" decoding="async" />
-              {% endif %}
-
-              <span class="photo-caption">{{ student.title }}</span>
-            </a>
-        </li>
+        {% include photo_card.html person=student %}
         {% endfor %}
       </ul>
     </div>
@@ -102,22 +71,7 @@ layout: index
       <h1 class="section-heading">Undergraduates</h1>
       <ul class="photo-list">
         {% for undergrad in site.undergrads %}
-        <li>
-          {% if undergrad.href %}
-          <a href="{{ undergrad.href }}">
-            {% else %}
-            <a href="index.html">
-              {% endif %}
-
-              {% if undergrad.img %}
-              <img src="{{ undergrad.img }}" alt="{{ undergrad.title }}" width="120" height="120" loading="lazy" decoding="async" />
-              {% else %}
-              <img src="assets/anonymous-avatar.webp" alt="{{ undergrad.title }}" width="120" height="120" loading="lazy" decoding="async" />
-              {% endif %}
-              
-              <span class="photo-caption">{{ undergrad.title }}</span>
-            </a>
-        </li>
+        {% include photo_card.html person=undergrad %}
         {% endfor %}
       </ul>
       <p class="contribute">Are you a PurPL-er, but not listed here? <a href="{{ new_issue }}?template=ADD_PURPL_MEMBER.yml">Add yourself!</a></p>
