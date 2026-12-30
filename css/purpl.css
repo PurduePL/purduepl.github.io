@@ -399,7 +399,6 @@ div.wrapper time {
 div.wrapper ul {
   list-style: none;
   margin-bottom: 0;
-  padding-top: 10px
 }
 
 div.wrapper {
@@ -412,9 +411,8 @@ div.wrapper {
   width: auto
 }
 
-div#news_items {
-  max-height: 450px;
-  padding-top: 20px
+div#news h1 {
+  margin-top: 10px;
 }
 
 .page-heading {
