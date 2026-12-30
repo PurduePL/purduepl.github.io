@@ -415,6 +415,13 @@ div#news h1 {
   margin-top: 10px;
 }
 
+/* Invitations to send in news or add a member. */
+div.container p.contribute {
+  font-size: 16px;
+  margin: 10px 0 0;
+  padding: 0;
+}
+
 .page-heading {
   margin-left: 0;
 }

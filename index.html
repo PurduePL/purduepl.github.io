@@ -1,6 +1,7 @@
 ---
 layout: index
 ---
+{% assign new_issue = "https://github.com/PurduePL/purduepl.github.io/issues/new" %}
 
 <div class="container">
   <div id="about">
@@ -24,6 +25,7 @@ layout: index
         <li id="more" style="display:none"><a href="?more">See all News posts</a></li>
       </ul>
     </div>
+    <p class="contribute">Have news to share? <a href="{{ new_issue }}?template=NEWS_POST.yml">Let us know!</a></p>
   </div>
 
   <div class="cards">
@@ -119,6 +121,8 @@ layout: index
         {% endfor %}
       </ul>
     </div>
+
+    <p class="contribute">Part of PurPL, but not listed here? <a href="{{ new_issue }}?template=ADD_PURPL_MEMBER.yml">Add yourself!</a></p>
 
     <!-- alumni -->
     <div class="cards-title" id="alumni">
