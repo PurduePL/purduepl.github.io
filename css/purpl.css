@@ -39,6 +39,7 @@ body {
   margin-top: 0;
   padding-bottom: 10px;
   padding-top: 10px;
+  color: #333;
 }
 
 @media only screen and (min-width: 1000px) {
@@ -48,29 +49,10 @@ body {
 }
 
 div,
-article,
-section,
-header,
+main,
 nav,
-figure,
 li {
   position: relative
-}
-
-cards {
-  height: auto;
-  overflow: scroll;
-  position: relative;
-  width: auto
-}
-
-.group:after {
-  clear: both;
-  content: ".";
-  display: block;
-  font-size: 0;
-  height: 0;
-  visibility: hidden
 }
 
 ::-moz-selection {
@@ -81,12 +63,6 @@ cards {
 html {
   background: linear-gradient(#270a38, transparent), linear-gradient(90deg, #792b41, transparent), linear-gradient(-90deg, #9b4258, transparent);
   padding: 5%
-}
-
-body,
-input,
-textarea {
-  color: #333
 }
 
 div.logo-container {
@@ -101,12 +77,6 @@ div.logo-title {
 }
 }
 
-.center {
-  display: block;
-  margin-left: auto;
-  margin-right: auto
-}
-
 h1,
 h2,
 h3,
@@ -118,7 +88,6 @@ h6 {
 
 h1 {
   color: #7a259a;
-  font-family: "Avant Garde", Avantgarde, "Century Gothic", CenturyGothic, "AppleGothic", sans-serif;
   font-size: 1.6em;
   font-weight: 600;
   letter-spacing: .05em;
@@ -204,7 +173,6 @@ ul.name-list .alumni-degree {
 h2,
 h3 {
   color: #333;
-  font-family: "Avant Garde", Avantgarde, "Century Gothic", CenturyGothic, "AppleGothic", sans-serif;
   font-weight: 200;
   letter-spacing: 1px;
   line-height: 1em;
@@ -222,20 +190,14 @@ h3 {
 
 a {
   color: #7a259a;
-  font-family: "Avant Garde", Avantgarde, "Century Gothic", CenturyGothic, "AppleGothic", sans-serif;
   text-decoration: none;
   transition: border-color .2s ease-in-out
 }
 
-div.content a:hover {
+main.content a:hover {
   color: #7a259a;
   text-decoration: underline;
   text-decoration-thickness: 10%;
-}
-
-section.intro-content div.about p a {
-  color: #fff;
-  font-size: 1.2em
 }
 
 p,
@@ -250,14 +212,7 @@ h4 {
   color: #71315a
 }
 
-section.intro-content {
-  margin-top: -4.5%;
-  padding: 5%;
-  width: 70%
-}
-
 div#about p {
-  font-family: "Avant Garde", Avantgarde, "Century Gothic", CenturyGothic, "AppleGothic", sans-serif;
   font-size: 16px;
   font-weight: 100;
   text-align: justify
@@ -294,7 +249,6 @@ div.purpl-header img {
 }
 p.acro {
   color: #2c2c2c;
-  font-family: "Avant Garde", Avantgarde, "Century Gothic", CenturyGothic, "AppleGothic", sans-serif;
   font-size: 57px;
   line-height: 1.1;
   padding-top: 11px;
@@ -315,54 +269,6 @@ p.acro:hover {
 
 p.acro span.acronym {
   color: #9d40c7
-}
-
-section.intro-content div.about {
-  background: rgba(255, 255, 255, 0.9);
-  border-bottom: 1px solid #fff;
-  border-top: 1px solid #fff;
-  color: #333;
-  padding: 2% 5% 2% 30%
-}
-
-
-div.faculty-info p:first-of-type {
-  margin-top: 15px
-}
-
-div.faculty-info p {
-  color: #62a69f;
-  margin-bottom: 0;
-  margin-top: 0;
-  padding-bottom: 2px;
-  padding-top: 2px
-}
-
-div.cards-left {
-  float: left;
-  margin-left: 2.5%;
-  width: 45%
-}
-
-div.cards-right {
-  float: right;
-  width: 45%
-}
-
-div.faculty-pic {
-  float: left;
-  margin-left: 40px;
-  margin-top: -8px;
-  width: auto
-}
-
-div.faculty-info {
-  float: right;
-  height: auto;
-  margin-right: 30px;
-  margin-top: 30px;
-  padding-left: 0;
-  width: 59%
 }
 
 div.cards {
@@ -428,19 +334,11 @@ div.container p.contribute {
   margin-left: 0;
 }
 
-div.about,
 div.container {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15)
 }
 
-.students-container {
-  background: hsla(0, 0%, 0%, .1);
-  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.9), 0 3px 6px rgba(0, 0, 0, 0.23);
-  margin: auto;
-  width: 100%
-}
-
-div.purpl-nav {
+nav.purpl-nav {
   background: rgba(255, 255, 255, 0.85);
   margin-top: 0;
   margin-left: auto;
@@ -454,12 +352,11 @@ div.purpl-nav {
   gap: 6px;
 }
 
-div.purpl-nav a.button {
+nav.purpl-nav a.button {
   border: 2px solid #592f51;
   border-color: #592f51;
   border-radius: 4px;
   color: #592f51;
-  font-family: "Avant Garde", Avantgarde, "Century Gothic", CenturyGothic, "AppleGothic", sans-serif;
   font-size: 20px;
   letter-spacing: 0;
   line-height: 20px;
@@ -468,7 +365,7 @@ div.purpl-nav a.button {
   display: inline-block;
 }
 
-div.purpl-nav a.button:hover {
+nav.purpl-nav a.button:hover {
   background-color: #270a38;
   color: #d2d2d3
 }
@@ -485,17 +382,18 @@ div.container {
   width: auto
 }
 
-/* Hold every page to viewport width on a phone. div.content is the wrapper all
+/* Hold every page to viewport width on a phone. main.content is the wrapper all
    layouts share; div.container misses the pages rendered straight from markdown. */
-div.content {
+main.content {
   overflow-wrap: break-word;
 }
 
-div.content pre {
+main.content pre {
   overflow-x: auto;
 }
 
 .video-embed iframe {
+  border: 0;
   aspect-ratio: 16 / 9;
   height: auto;
   max-width: 100%;
@@ -564,13 +462,6 @@ div.content pre {
   margin-top: 0.4em;
 }
 
-div.seminar-footer {
-  font-size: 16px;
-  margin-bottom: 3%;
-  margin-top: -3%;
-  text-align: center
-}
-
 div#courses-table {
   font-size: 20px;
   margin: auto;
@@ -604,8 +495,7 @@ div.abstract-header {
   margin-bottom: 1em;
 }
 
-ul.photo-list img,
-ul.name-list img {
+ul.photo-list img {
   width: 100%;
   aspect-ratio: 1;
   object-fit: cover;
@@ -643,12 +533,9 @@ ul.photo-list a .photo-caption {
   margin-top: 25px;
 }
 
-.overflow-x {
-  overflow-x: auto;
-}
-
 .video-embed {
   margin-top: 15pt;
+  text-align: center;
 }
 
 .error-page {
@@ -728,7 +615,7 @@ ul.photo-list a .photo-caption {
   margin-left: 0;
 }
 
-.zoom-badge:hover {
+main.content .zoom-badge:hover {
   background-color: #7a259a;
   color: #fff;
 }
@@ -835,11 +722,6 @@ ul.photo-list a .photo-caption {
     background-color: #faf7fb;
     margin-top: -9px; /* meet the talk's own box above */
   }
-}
-
-div#courses-table table th,
-div#courses-table table td {
-  padding: 8px
 }
 
 /* Publications page */
