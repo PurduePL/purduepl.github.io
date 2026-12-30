@@ -7,6 +7,7 @@ category: facultycard
 date: 2016-08-09 21:00:00
 img: assets/milind.webp
 href: https://engineering.purdue.edu/~milind/
+openalex: "A5075916086"
 ---
 
 Automatically optimizing irregular applications,

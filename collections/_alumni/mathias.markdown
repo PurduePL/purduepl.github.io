@@ -8,6 +8,7 @@ category: facultycard
 date: 2016-08-09 18:00:00
 img: assets/mathias.webp
 href: https://nebelwelt.net/
+openalex: "A5065116578"
 employer: "EPFL"
 ---
 

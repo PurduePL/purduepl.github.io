@@ -1,0 +1,86 @@
+---
+layout: default
+page_title: Publications
+# The Research page this replaced lived here; keep its links working.
+redirect_from: /research.html
+# ACM's artifact badges (v1.1), in ACM's order. A paper shows the ones listed
+# under acm_badges in _data/publication_extras.yml; images are in assets/acm-badges/.
+acm_badges:
+  - { key: available, label: "Artifacts Available" }
+  - { key: functional, label: "Artifacts Evaluated – Functional" }
+  - { key: reusable, label: "Artifacts Evaluated – Reusable" }
+  - { key: reproduced, label: "Results Reproduced" }
+  - { key: replicated, label: "Results Replicated" }
+---
+{% assign pubs = site.data.publications %}
+{% assign extras = site.data.publication_extras %}
+{% assign repo = "https://github.com/PurduePL/purduepl.github.io" %}
+<div class="container" id="publications-container">
+  <h1 class="page-heading">Publications</h1>
+
+  <p class="pub-intro">
+    Missing a paper, or have an artifact or talk video to link?
+    <a href="{{ repo }}/issues/new?template=PUBLICATION_LINK.yml">Let us know!</a>
+  </p>
+
+  <form class="pub-filters" id="pub-filters" hidden>
+    <fieldset class="pub-toggle">
+      <legend class="visually-hidden">Venues</legend>
+      <label><input type="radio" name="venues" value="sigplan"> SIGPLAN</label>
+      <label><input type="radio" name="venues" value="all" checked> All venues</label>
+    </fieldset>
+    <label class="pub-faculty-filter">
+      <span class="visually-hidden">Faculty</span>
+      <select id="pub-faculty">
+        <option value="">All faculty</option>
+        {% assign faculty = pubs.faculty | sort: "name" %}
+        {% for f in faculty %}{% unless f.former %}<option value="{{ f.slug }}">{{ f.name }}</option>{% endunless %}{% endfor %}
+      </select>
+    </label>
+  </form>
+
+  {% comment %}
+    Links come from OpenAlex and publication_extras.yml, not from us, and many
+    publishers turn away link checkers, so htmlproofer skips this list.
+  {% endcomment %}
+  <div id="pub-results" data-proofer-ignore>
+  {% assign years = pubs.papers | group_by: "year" %}
+  {% for year in years %}
+    <section class="pub-year">
+      <h2>{{ year.name }}</h2>
+      <ol class="pub-list">
+      {% for p in year.items %}
+        {% assign extra = nil %}
+        {% if p.doi %}{% assign extra = extras[p.doi] %}{% endif %}
+        {% unless extra.hide %}
+        <li class="pub" data-faculty="{{ p.faculty | join: ' ' }}"{% if p.sigplan %} data-sigplan{% endif %}>
+          <span class="pub-venue" title="{{ p.venue_full | escape }}">{{ p.venue | escape }}</span>
+          <span class="pub-body">
+            {% if p.url %}<a class="pub-title" href="{{ p.url }}">{{ p.title | escape }}</a>{% else %}<span class="pub-title">{{ p.title | escape }}</span>{% endif %}
+            {% if extra.award %}<span class="pub-badge pub-award">{{ extra.award | escape }}</span>{% endif %}
+            <span class="pub-authors">{% for a in p.authors %}{% if a.role %}<span class="pub-{{ a.role }}">{{ a.name | escape }}</span>{% else %}{{ a.name | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</span>
+            <span class="pub-links">
+              {% if p.pdf %}<a class="pub-pdf" href="{{ p.pdf }}">PDF</a>{% endif %}
+              {% if p.arxiv %}<a href="{{ p.arxiv }}">arXiv</a>{% endif %}
+              {% comment %}
+                ACM's badges appear only where publication_extras.yml records that
+                ACM awarded them; they then stand in for the plain artifact icon.
+              {% endcomment %}
+              {% assign awarded = extra.acm_badges %}
+              {% if awarded.size > 0 %}<span class="pub-acm-badges">{% for badge in page.acm_badges %}{% if awarded contains badge.key %}<img src="{{ site.baseurl }}/assets/acm-badges/{{ badge.key }}.webp" width="20" height="20" alt="ACM {{ badge.label }} badge" title="ACM {{ badge.label }}">{% endif %}{% endfor %}</span>{% endif %}
+              {% comment %} A hand-entered artifact link replaces the ones the script found. {% endcomment %}
+              {% unless extra.artifact %}{% for link in p.artifacts %}<a class="pub-artifact{% if awarded.size > 0 %} pub-artifact-acm{% endif %}" href="{{ link }}">Artifact</a>{% endfor %}{% endunless %}
+              {% if extra.artifact %}<a class="pub-artifact{% if awarded.size > 0 %} pub-artifact-acm{% endif %}" href="{{ extra.artifact }}">Artifact</a>{% endif %}
+              {% if extra.slides %}<a href="{{ extra.slides }}">Slides</a>{% endif %}
+              {% if extra.video %}<a href="{{ extra.video }}">Video</a>{% endif %}
+            </span>
+          </span>
+        </li>
+        {% endunless %}
+      {% endfor %}
+      </ol>
+    </section>
+  {% endfor %}
+  </div>
+</div>
+<script src="{{ site.baseurl }}/assets/js/publications.js" defer></script>

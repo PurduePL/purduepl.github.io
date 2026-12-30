@@ -1,0 +1,46 @@
+name: Publication links
+description: Add an artifact, slides, video, award or ACM badges to a paper on the Publications page, or report a missing or wrong paper
+title: "Publication: "
+labels: [publication]
+body:
+  - type: input
+    id: doi
+    attributes:
+      label: DOI
+      description: The paper's DOI, e.g. 10.1145/3808323. For a missing paper, give its DOI or a link.
+    validations:
+      required: true
+  - type: input
+    id: artifact
+    attributes:
+      label: Artifact link
+      placeholder: https://doi.org/10.5281/zenodo.…
+  - type: input
+    id: slides
+    attributes:
+      label: Slides link
+  - type: input
+    id: video
+    attributes:
+      label: Talk video link
+  - type: checkboxes
+    id: acm-badges
+    attributes:
+      label: ACM artifact badges
+      description: Tick only the badges ACM awarded (they are printed on the paper's first page).
+      options:
+        - label: Artifacts Available
+        - label: Artifacts Evaluated – Functional
+        - label: Artifacts Evaluated – Reusable
+        - label: Results Reproduced
+        - label: Results Replicated
+  - type: input
+    id: award
+    attributes:
+      label: Award
+      placeholder: Distinguished Paper
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: For example, the paper is missing, is not ours, or is listed twice.

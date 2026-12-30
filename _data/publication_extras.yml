@@ -1,0 +1,82 @@
+# Hand-added details for papers on publications.html, keyed by DOI (as the
+# paper's "doi" field in publications.json gives it, without https://doi.org/).
+# collections/generate_publications.py never writes this file, so these
+# survive every refresh. Every field is optional:
+#
+#   artifact: link to the paper's artifact (replaces any the script found)
+#   slides:   link to slides
+#   video:    link to a talk recording
+#   award:    badge text, e.g. "Distinguished Paper"
+#   acm_badges: ACM artifact badges the paper was awarded, any of:
+#             available, functional, reusable, reproduced, replicated.
+#             Shown as ACM's badge images next to the artifact link. List only
+#             badges ACM actually awarded (they're printed on the paper).
+#   hide:     true to leave the paper off the page (a misattributed record)
+#
+# Example:
+#
+# "10.1145/3808323":
+#   award: Distinguished Paper
+#   acm_badges: [available, functional, reusable]
+
+# Badges and artifact links below are from the paper pages on Ben Delaware's website,
+# https://www.cs.purdue.edu/homes/bendy/ (December 2026).
+
+"10.1145/3763158": # We've Got You Covered (OOPSLA 2025)
+  acm_badges: [available, reusable]
+"10.1145/3571196": # A Type-Based Approach to Divide-and-Conquer Recursion in Coq (POPL 2023)
+  acm_badges: [available, reusable]
+  artifact: https://doi.org/10.5281/zenodo.7305612
+"10.1145/3591271": # Covering All the Bases (PLDI 2023)
+  acm_badges: [available, reusable]
+  artifact: https://doi.org/10.5281/zenodo.7811004
+"10.1145/3656433": # A HAT Trick (PLDI 2024)
+  acm_badges: [available, reusable]
+  artifact: https://doi.org/10.5281/zenodo.10806685
+"10.1145/3498713": # Oblivious Algebraic Data Types (POPL 2022)
+  acm_badges: [available, reusable]
+  artifact: https://doi.org/10.5281/zenodo.5652106
+"10.1007/978-3-031-21037-2_4": # RHLE (APLAS 2022)
+  acm_badges: [available, functional, reusable]
+  artifact: https://doi.org/10.5281/zenodo.7086340
+"10.1145/3485493": # Data-Driven Abductive Inference of Library Specifications (OOPSLA 2021)
+  acm_badges: [available, functional, reusable]
+  artifact: https://doi.org/10.5281/zenodo.5130646
+"10.1145/3591261": # Taype (PLDI 2023)
+  acm_badges: [available, reusable]
+"10.1145/3649861": # Taypsi (OOPSLA 2024)
+  acm_badges: [available, reusable, reproduced]
+"10.1145/3720474": # KestRel (OOPSLA 2025)
+  acm_badges: [available, reusable, reproduced]
+  artifact: https://doi.org/10.5281/zenodo.14942558
+"10.1145/3808264": # Trace-Guided Synthesis of Effectful Test Generators (PLDI 2026)
+  acm_badges: [available, reusable]
+"10.1145/3828688": # LoCalMem (ICFP 2026)
+  acm_badges: [available, functional]
+"10.1145/3839518": # Type, Ability, and Effect Systems (OOPSLA 2026)
+  acm_badges: [available, functional, reproduced]
+"10.1145/3808323": # Typestate via Revocable Capabilities (PLDI 2026)
+  acm_badges: [available, functional]
+"10.1145/3798254": # When Lifetimes Liberate (OOPSLA 2026)
+  acm_badges: [available, reusable, reproduced]
+"10.1145/3763172": # Complete the Cycle (OOPSLA 2025)
+  acm_badges: [available, reusable, reproduced]
+"10.1145/3763116": # Modeling Reachability Types with Logical Relations (OOPSLA 2025)
+  acm_badges: [available, reusable, reproduced]
+"10.1109/icse48619.2023.00116": # Compiling Parallel Symbolic Execution with Continuations (ICSE 2023)
+  acm_badges: [available, functional]
+  artifact: https://github.com/Generative-Program-Analysis/GenSym
+"10.1145/3798202": # Taming the Hydra (OOPSLA 2026)
+  acm_badges: [available, reusable, reproduced]
+"10.1145/3729258": # Circuit Optimization using Arithmetic Table Lookups (PLDI 2025)
+  acm_badges: [available, reusable]
+  # The artifact is titled by the tool's name ("COATL Artifact"), so no title search finds it.
+  artifact: https://doi.org/10.5281/zenodo.15047676
+"10.1145/3582016.3582057": # Coyote (ASPLOS 2023)
+  acm_badges: [available, functional, reproduced]
+  # The artifact reorders the title ("A Vectorizing Compiler for ..."), so no title search finds it.
+  artifact: https://doi.org/10.5281/zenodo.7591602
+"10.1145/3578360.3580267": # HyBF (CC 2023)
+  acm_badges: [available, reusable, reproduced]
+"10.1145/3453483.3454094": # Vectorized Secure Evaluation of Decision Forests (PLDI 2021)
+  acm_badges: [available, functional]

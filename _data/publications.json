@@ -1,0 +1,6762 @@
+{
+ "updated": "2026-12-21",
+ "since": 2016,
+ "faculty": [
+  {
+   "slug": "MichaelBorkowski",
+   "name": "Michael Borkowski"
+  },
+  {
+   "slug": "bendelaware",
+   "name": "Ben Delaware"
+  },
+  {
+   "slug": "changhee",
+   "name": "Changhee Jung"
+  },
+  {
+   "slug": "divincenzo",
+   "name": "Jenna DiVincenzo"
+  },
+  {
+   "slug": "jamesdavis",
+   "name": "James Davis"
+  },
+  {
+   "slug": "jingbowang",
+   "name": "Jingbo Wang"
+  },
+  {
+   "slug": "lintan",
+   "name": "Lin Tan"
+  },
+  {
+   "slug": "milind",
+   "name": "Milind Kulkarni"
+  },
+  {
+   "slug": "suresh",
+   "name": "Suresh Jagannathan"
+  },
+  {
+   "slug": "tianyi_zhang",
+   "name": "Tianyi Zhang"
+  },
+  {
+   "slug": "tiark",
+   "name": "Tiark Rompf"
+  },
+  {
+   "slug": "xiangyu",
+   "name": "Xiangyu Zhang"
+  },
+  {
+   "slug": "xiaokang",
+   "name": "Xiaokang Qiu"
+  },
+  {
+   "slug": "mathias",
+   "name": "Mathias Payer",
+   "former": true
+  },
+  {
+   "slug": "midkiff",
+   "name": "Samuel Midkiff",
+   "former": true
+  },
+  {
+   "slug": "roopsha",
+   "name": "Roopsha Samanta",
+   "former": true
+  }
+ ],
+ "papers": [
+  {
+   "title": "When Dependencies Depend: A Large-Scale Study on Conditional Dependencies and Their Security Implications in C/C++",
+   "year": 2026,
+   "date": "2026-10-07",
+   "venue": "ASE",
+   "venue_full": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "authors": [
+    {
+     "name": "Yifeng Di"
+    },
+    {
+     "name": "Junwei Zhang"
+    },
+    {
+     "name": "Tianyi Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tianyi_zhang"
+   ],
+   "doi": "10.1145/3832783.3834398",
+   "url": "https://doi.org/10.1145/3832783.3834398",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3832783.3834398?download=true"
+  },
+  {
+   "title": "Context-Aware Trust Verification for Identity-Based Software Signing",
+   "year": 2026,
+   "date": "2026-10-07",
+   "venue": "ASE",
+   "venue_full": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "authors": [
+    {
+     "name": "Chinenye Okafor"
+    },
+    {
+     "name": "James C. Davis",
+     "role": "faculty"
+    },
+    {
+     "name": "Santiago Torres-Arias"
+    }
+   ],
+   "faculty": [
+    "jamesdavis"
+   ],
+   "doi": "10.1145/3832783.3834333",
+   "url": "https://doi.org/10.1145/3832783.3834333",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3832783.3834333?download=true",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.19247768"
+   ]
+  },
+  {
+   "title": "Conflict Extraction in Probabilistic Datalog Analyses",
+   "year": 2026,
+   "date": "2026-10-07",
+   "venue": "ASE",
+   "venue_full": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "authors": [
+    {
+     "name": "Siyu Chen"
+    },
+    {
+     "name": "Chungha Sung"
+    },
+    {
+     "name": "Xuyang Li",
+     "role": "student"
+    },
+    {
+     "name": "Jingbo Wang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "jingbowang"
+   ],
+   "doi": "10.1145/3832783.3834404",
+   "url": "https://doi.org/10.1145/3832783.3834404",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3832783.3834404?download=true",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.19686406"
+   ],
+   "arxiv": "https://doi.org/10.48550/arxiv.2608.10755"
+  },
+  {
+   "title": "Type, Ability, and Effect Systems: Perspectives on Purity, Semantics, and Expressiveness",
+   "year": 2026,
+   "date": "2026-10-01",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Yuyan Bao"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3839518",
+   "url": "https://doi.org/10.1145/3839518",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3839518?download=true",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.21983188"
+   ]
+  },
+  {
+   "title": "CAST: A Compiler-Based Framework for Systematically Testing LLM Compositional Safety",
+   "year": 2026,
+   "date": "2026-10-01",
+   "venue": "ISSTA",
+   "venue_full": "Proceedings of the ACM on Software Engineering",
+   "authors": [
+    {
+     "name": "Lu Yan"
+    },
+    {
+     "name": "Zhuo Zhang"
+    },
+    {
+     "name": "Xiangzhe Xu"
+    },
+    {
+     "name": "Shengwei An",
+     "role": "student"
+    },
+    {
+     "name": "Guangyu Shen"
+    },
+    {
+     "name": "Zhou Xuan"
+    },
+    {
+     "name": "Xuan Chen"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3832237",
+   "url": "https://doi.org/10.1145/3832237",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3832237?download=true",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.21010283"
+   ]
+  },
+  {
+   "title": "LoCalMem: Type-Directed Adaptive Serialization for Location- and Content-Addressable Memory",
+   "year": 2026,
+   "date": "2026-08-17",
+   "venue": "ICFP",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Mike Rainey"
+    },
+    {
+     "name": "Michael H. Borkowski",
+     "role": "faculty"
+    },
+    {
+     "name": "Michael Vollmer"
+    },
+    {
+     "name": "Chaitanya S. Koparkar"
+    },
+    {
+     "name": "Mikah Kainen",
+     "role": "student"
+    },
+    {
+     "name": "Vidush Singhal",
+     "role": "student"
+    }
+   ],
+   "faculty": [
+    "MichaelBorkowski"
+   ],
+   "doi": "10.1145/3828688",
+   "url": "https://doi.org/10.1145/3828688",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3828688",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.20315615"
+   ]
+  },
+  {
+   "title": "Polymorphic coverage types",
+   "year": 2026,
+   "date": "2026-08-11",
+   "venue": "JFP",
+   "venue_full": "Journal of Functional Programming",
+   "authors": [
+    {
+     "name": "Zhe Zhou",
+     "role": "student"
+    },
+    {
+     "name": "Ashish Mishra",
+     "role": "student"
+    },
+    {
+     "name": "Benjamin Delaware",
+     "role": "faculty"
+    },
+    {
+     "name": "Suresh Jagannathan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "bendelaware",
+    "suresh"
+   ],
+   "doi": "10.46298/jfp.17755",
+   "url": "https://doi.org/10.46298/jfp.17755",
+   "pdf": "https://jfp.episciences.org/en/articles/17755/download",
+   "arxiv": "https://doi.org/10.48550/arxiv.2304.03393"
+  },
+  {
+   "title": "Liquid Tree Automata",
+   "year": 2026,
+   "date": "2026-07-24",
+   "venue": "CAV",
+   "venue_full": "Lecture notes in computer science",
+   "authors": [
+    {
+     "name": "Ashish Kumar Mishra"
+    },
+    {
+     "name": "Suresh Jagannathan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "suresh"
+   ],
+   "doi": "10.1007/978-3-032-32519-8_15",
+   "url": "https://doi.org/10.1007/978-3-032-32519-8_15",
+   "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-032-32519-8_15.pdf",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.19821155"
+   ]
+  },
+  {
+   "title": "Incremental Inference for Probabilistic Datalog",
+   "year": 2026,
+   "date": "2026-07-24",
+   "venue": "CAV",
+   "venue_full": "Lecture notes in computer science",
+   "authors": [
+    {
+     "name": "Xuyang Li",
+     "role": "student"
+    },
+    {
+     "name": "Weiyi Chen"
+    },
+    {
+     "name": "Işıl Dillig"
+    },
+    {
+     "name": "Jingbo Wang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "jingbowang"
+   ],
+   "doi": "10.1007/978-3-032-32537-2_8",
+   "url": "https://doi.org/10.1007/978-3-032-32537-2_8",
+   "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-032-32537-2_8.pdf",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.19644611"
+   ]
+  },
+  {
+   "title": "How Many Quantum Circuit Identities Are Needed to Generate All Others?",
+   "year": 2026,
+   "date": "2026-07-24",
+   "venue": "CAV",
+   "venue_full": "Lecture notes in computer science",
+   "authors": [
+    {
+     "name": "Yuantian Ding",
+     "role": "student"
+    },
+    {
+     "name": "Nengkun Yu"
+    },
+    {
+     "name": "Xiaokang Qiu",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiaokang"
+   ],
+   "doi": "10.1007/978-3-032-32537-2_14",
+   "url": "https://doi.org/10.1007/978-3-032-32537-2_14",
+   "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-032-32537-2_14.pdf",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.19836377"
+   ]
+  },
+  {
+   "title": "Lessons from Mitigating False Positives in Google's OSS-Fuzz-Gen",
+   "year": 2026,
+   "date": "2026-07-05",
+   "venue": "FSE",
+   "venue_full": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "authors": [
+    {
+     "name": "Paschal C. Amusuo"
+    },
+    {
+     "name": "Dongge Liu"
+    },
+    {
+     "name": "Ricardo Andrés Calvo Méndez"
+    },
+    {
+     "name": "Jonathan Metzman"
+    },
+    {
+     "name": "Oliver Chang"
+    },
+    {
+     "name": "James C. Davis",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "jamesdavis"
+   ],
+   "doi": "10.1145/3803437.3805205",
+   "url": "https://doi.org/10.1145/3803437.3805205",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3803437.3805205"
+  },
+  {
+   "title": "NESA: Relational Neuro-Symbolic Static Program Analysis",
+   "year": 2026,
+   "date": "2026-06-30",
+   "venue": "FSE",
+   "venue_full": "Proceedings of the ACM on Software Engineering",
+   "authors": [
+    {
+     "name": "Chengpeng Wang"
+    },
+    {
+     "name": "Yifei Gao"
+    },
+    {
+     "name": "Wuqi Zhang"
+    },
+    {
+     "name": "Xuwei Liu"
+    },
+    {
+     "name": "Jinyao Guo"
+    },
+    {
+     "name": "Mingwei Zheng"
+    },
+    {
+     "name": "Qingkai Shi"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3808161",
+   "url": "https://doi.org/10.1145/3808161"
+  },
+  {
+   "title": "Typestate via Revocable Capabilities",
+   "year": 2026,
+   "date": "2026-06-08",
+   "venue": "PLDI",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Songlin Jia",
+     "role": "student"
+    },
+    {
+     "name": "C.M. Liu"
+    },
+    {
+     "name": "Siyuan He",
+     "role": "student"
+    },
+    {
+     "name": "Haotian Deng"
+    },
+    {
+     "name": "Yuyan Bao"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3808323",
+   "url": "https://doi.org/10.1145/3808323",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3808323",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.18939634"
+   ]
+  },
+  {
+   "title": "Trace-Guided Synthesis of Effectful Test Generators",
+   "year": 2026,
+   "date": "2026-06-08",
+   "venue": "PLDI",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Zhe Zhou",
+     "role": "student"
+    },
+    {
+     "name": "Ankush Desai"
+    },
+    {
+     "name": "Benjamin Delaware",
+     "role": "faculty"
+    },
+    {
+     "name": "Suresh Jagannathan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "bendelaware",
+    "suresh"
+   ],
+   "doi": "10.1145/3808264",
+   "url": "https://doi.org/10.1145/3808264",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3808264",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.19072210"
+   ]
+  },
+  {
+   "title": "Escape with Your Self: Sound and Expressive Bidirectional Typing with Avoidance for Reachability Types",
+   "year": 2026,
+   "date": "2026-06-08",
+   "venue": "PLDI",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Songlin Jia",
+     "role": "student"
+    },
+    {
+     "name": "Guannan Wei",
+     "role": "student"
+    },
+    {
+     "name": "Siyuan He",
+     "role": "student"
+    },
+    {
+     "name": "Yuyan Bao"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3808335",
+   "url": "https://doi.org/10.1145/3808335",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3808335",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.16593602"
+   ]
+  },
+  {
+   "title": "Unified Software Engineering Agent as AI Software Engineer",
+   "year": 2026,
+   "date": "2026-04-12",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Leonhard Applis"
+    },
+    {
+     "name": "Yuntong Zhang"
+    },
+    {
+     "name": "Shanchao Liang"
+    },
+    {
+     "name": "Nan Jiang"
+    },
+    {
+     "name": "Lin Tan",
+     "role": "faculty"
+    },
+    {
+     "name": "Abhik Roychoudhury"
+    }
+   ],
+   "faculty": [
+    "lintan"
+   ],
+   "doi": "10.1145/3744916.3773202",
+   "url": "https://doi.org/10.1145/3744916.3773202"
+  },
+  {
+   "title": "SpecOps: A Fully Automated AI Agent Testing Framework in Real-World GUI Environments",
+   "year": 2026,
+   "date": "2026-04-12",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Syed Yusuf Ahmed"
+    },
+    {
+     "name": "Shiwei Feng"
+    },
+    {
+     "name": "Chanwoo Bae"
+    },
+    {
+     "name": "Calix Barrus Xiangyu Zhang"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3744916.3787778",
+   "url": "https://doi.org/10.1145/3744916.3787778"
+  },
+  {
+   "title": "Learning From Software Failures: A Case Study at a National Space Research Center",
+   "year": 2026,
+   "date": "2026-04-12",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Dharun Anandayuvaraj",
+     "role": "student"
+    },
+    {
+     "name": "Tanmay Singla"
+    },
+    {
+     "name": "Zain A. H. Hammadeh"
+    },
+    {
+     "name": "Andreas Lund"
+    },
+    {
+     "name": "Alexandra Holloway"
+    },
+    {
+     "name": "James C. Davis",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "jamesdavis"
+   ],
+   "doi": "10.1145/3744916.3773149",
+   "url": "https://doi.org/10.1145/3744916.3773149",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.17754814"
+   ]
+  },
+  {
+   "title": "Automating API Documentation from Crowdsourced Knowledge",
+   "year": 2026,
+   "date": "2026-04-12",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Bonan Kou"
+    },
+    {
+     "name": "Zijie Zhou"
+    },
+    {
+     "name": "Muhao Chen"
+    },
+    {
+     "name": "Tianyi Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tianyi_zhang"
+   ],
+   "doi": "10.1145/3744916.3773130",
+   "url": "https://doi.org/10.1145/3744916.3773130"
+  },
+  {
+   "title": "When Lifetimes Liberate: A Type System for Arenas with Higher-Order Reachability Tracking",
+   "year": 2026,
+   "date": "2026-04-10",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Siyuan He",
+     "role": "student"
+    },
+    {
+     "name": "Songlin Jia",
+     "role": "student"
+    },
+    {
+     "name": "Yuyan Bao"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3798254",
+   "url": "https://doi.org/10.1145/3798254",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3798254",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.18370231"
+   ]
+  },
+  {
+   "title": "Taming the Hydra: Targeted Control-Flow Transformations for Dynamic Symbolic Execution",
+   "year": 2026,
+   "date": "2026-04-10",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Charitha Saumya",
+     "role": "student"
+    },
+    {
+     "name": "Muhammad Hassan"
+    },
+    {
+     "name": "Rohan Gangaraju",
+     "role": "student"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    },
+    {
+     "name": "Kirshanthan Sundararajah",
+     "role": "student"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1145/3798202",
+   "url": "https://doi.org/10.1145/3798202",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3798202",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.18463280"
+   ]
+  },
+  {
+   "title": "Mechanically Translating Iterative Dataflow Analysis to Algebraic Program Analysis",
+   "year": 2026,
+   "date": "2026-04-10",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Chenyu Zhou"
+    },
+    {
+     "name": "Jingbo Wang",
+     "role": "faculty"
+    },
+    {
+     "name": "Chao Wang"
+    }
+   ],
+   "faculty": [
+    "jingbowang"
+   ],
+   "doi": "10.1145/3798216",
+   "url": "https://doi.org/10.1145/3798216",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3798216",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.17291329"
+   ]
+  },
+  {
+   "title": "RFCAudit: AI Agent for Auditing Protocol Implementations Against RFC Specifications",
+   "year": 2025,
+   "date": "2025-11-16",
+   "venue": "ASE",
+   "venue_full": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "authors": [
+    {
+     "name": "Mingwei Zheng"
+    },
+    {
+     "name": "Chengpeng Wang"
+    },
+    {
+     "name": "Xuwei Liu"
+    },
+    {
+     "name": "Jinyao Guo"
+    },
+    {
+     "name": "Shiwei Feng"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1109/ase63991.2025.00105",
+   "url": "https://doi.org/10.1109/ase63991.2025.00105",
+   "pdf": "https://arxiv.org/pdf/2506.00714"
+  },
+  {
+   "title": "LLM-Assisted Synthesis of High-Assurance C Programs",
+   "year": 2025,
+   "date": "2025-11-16",
+   "venue": "ASE",
+   "venue_full": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "authors": [
+    {
+     "name": "Prasita Mukherjee",
+     "role": "student"
+    },
+    {
+     "name": "Minghai Lu"
+    },
+    {
+     "name": "Benjamin Delaware",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "bendelaware"
+   ],
+   "doi": "10.1109/ase63991.2025.00255",
+   "url": "https://doi.org/10.1109/ase63991.2025.00255"
+  },
+  {
+   "title": "We’ve Got You Covered: Type-Guided Repair of Incomplete Input Generators",
+   "year": 2025,
+   "date": "2025-10-09",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Patrick LaFontaine",
+     "role": "student"
+    },
+    {
+     "name": "Zhe Zhou",
+     "role": "student"
+    },
+    {
+     "name": "Ashish Mishra",
+     "role": "student"
+    },
+    {
+     "name": "Suresh Jagannathan",
+     "role": "faculty"
+    },
+    {
+     "name": "Benjamin Delaware",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "bendelaware",
+    "suresh"
+   ],
+   "doi": "10.1145/3763158",
+   "url": "https://doi.org/10.1145/3763158",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3763158",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.15761807"
+   ]
+  },
+  {
+   "title": "Probabilistic Inference for Datalog with Correlated Inputs",
+   "year": 2025,
+   "date": "2025-10-09",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Jingbo Wang",
+     "role": "faculty"
+    },
+    {
+     "name": "Shashin Halalingaiah"
+    },
+    {
+     "name": "Weiyi Chen"
+    },
+    {
+     "name": "Chao Wang"
+    },
+    {
+     "name": "Işıl Dillig"
+    }
+   ],
+   "faculty": [
+    "jingbowang"
+   ],
+   "doi": "10.1145/3763058",
+   "url": "https://doi.org/10.1145/3763058",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3763058",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.15760452"
+   ]
+  },
+  {
+   "title": "Modeling Reachability Types with Logical Relations: Semantic Type Soundness, Termination, Effect Safety, and Equational Theory",
+   "year": 2025,
+   "date": "2025-10-09",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Yuyan Bao"
+    },
+    {
+     "name": "Songlin Jia",
+     "role": "student"
+    },
+    {
+     "name": "Guannan Wei",
+     "role": "student"
+    },
+    {
+     "name": "Oliver Bračevac",
+     "role": "student"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3763116",
+   "url": "https://doi.org/10.1145/3763116",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3763116",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.16934166"
+   ]
+  },
+  {
+   "title": "Complete the Cycle: Reachability Types with Expressive Cyclic References",
+   "year": 2025,
+   "date": "2025-10-09",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Haotian Deng"
+    },
+    {
+     "name": "Siyuan He",
+     "role": "student"
+    },
+    {
+     "name": "Songlin Jia",
+     "role": "student"
+    },
+    {
+     "name": "Yuyan Bao"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3763172",
+   "url": "https://doi.org/10.1145/3763172",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3763172",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.16912405"
+   ]
+  },
+  {
+   "title": "A Systematic Threat Modeling of LLM Applications",
+   "year": 2025,
+   "date": "2025-06-23",
+   "venue": "FSE",
+   "venue_full": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "authors": [
+    {
+     "name": "Guanhong Tao"
+    },
+    {
+     "name": "Siyuan Cheng"
+    },
+    {
+     "name": "Zhuo Zhang"
+    },
+    {
+     "name": "Junmin Zhu"
+    },
+    {
+     "name": "Guangyu Shen"
+    },
+    {
+     "name": "Wanjing Han"
+    },
+    {
+     "name": "Mu Zhang"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3696630.3728712",
+   "url": "https://doi.org/10.1145/3696630.3728712",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3696630.3728712"
+  },
+  {
+   "title": "Validating Network Protocol Parsers with Traceable RFC Document Interpretation",
+   "year": 2025,
+   "date": "2025-06-22",
+   "venue": "ISSTA",
+   "venue_full": "Proceedings of the ACM on Software Engineering",
+   "authors": [
+    {
+     "name": "Mingwei Zheng"
+    },
+    {
+     "name": "Danning Xie",
+     "role": "student"
+    },
+    {
+     "name": "Qingkai Shi"
+    },
+    {
+     "name": "Chengpeng Wang"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3728955",
+   "url": "https://doi.org/10.1145/3728955",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3728955"
+  },
+  {
+   "title": "Finding 709 Defects in 258 Projects: An Experience Report on Applying CodeQL to Open-Source Embedded Software (Experience Paper)",
+   "year": 2025,
+   "date": "2025-06-22",
+   "venue": "ISSTA",
+   "venue_full": "Proceedings of the ACM on Software Engineering",
+   "authors": [
+    {
+     "name": "Mingjie Shen"
+    },
+    {
+     "name": "Akul Abhilash Pillai"
+    },
+    {
+     "name": "Brian A. Yuan"
+    },
+    {
+     "name": "James C. Davis",
+     "role": "faculty"
+    },
+    {
+     "name": "Aravind Kumar Machiry"
+    }
+   ],
+   "faculty": [
+    "jamesdavis"
+   ],
+   "doi": "10.1145/3728923",
+   "url": "https://doi.org/10.1145/3728923",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3728923",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.15200315"
+   ]
+  },
+  {
+   "title": "Towards Understanding Fine-Grained Programming Mistakes and Fixing Patterns in Data Science",
+   "year": 2025,
+   "date": "2025-06-19",
+   "venue": "FSE",
+   "venue_full": "Proceedings of the ACM on Software Engineering",
+   "authors": [
+    {
+     "name": "Weihao Chen"
+    },
+    {
+     "name": "Jia Lin Cheoh"
+    },
+    {
+     "name": "Manthan Keim"
+    },
+    {
+     "name": "Sabine Brunswicker"
+    },
+    {
+     "name": "Tianyi Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tianyi_zhang"
+   ],
+   "doi": "10.1145/3729352",
+   "url": "https://doi.org/10.1145/3729352",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3729352"
+  },
+  {
+   "title": "ROSCallBaX: Statically Detecting Inconsistencies in Callback Function Setup of Robotic Systems",
+   "year": 2025,
+   "date": "2025-06-19",
+   "venue": "FSE",
+   "venue_full": "Proceedings of the ACM on Software Engineering",
+   "authors": [
+    {
+     "name": "Sayali Kate"
+    },
+    {
+     "name": "Yifei Gao"
+    },
+    {
+     "name": "Shiwei Feng"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3715748",
+   "url": "https://doi.org/10.1145/3715748",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3715748",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.13882806"
+   ]
+  },
+  {
+   "title": "Multi-modal Traffic Scenario Generation for Autonomous Driving System Testing",
+   "year": 2025,
+   "date": "2025-06-19",
+   "venue": "FSE",
+   "venue_full": "Proceedings of the ACM on Software Engineering",
+   "authors": [
+    {
+     "name": "Zhi Tu"
+    },
+    {
+     "name": "Liangkun Niu"
+    },
+    {
+     "name": "Wei Fan"
+    },
+    {
+     "name": "Tianyi Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tianyi_zhang"
+   ],
+   "doi": "10.1145/3729348",
+   "url": "https://doi.org/10.1145/3729348"
+  },
+  {
+   "title": "Circuit Optimization using Arithmetic Table Lookups",
+   "year": 2025,
+   "date": "2025-06-10",
+   "venue": "PLDI",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Raghav Malik",
+     "role": "student"
+    },
+    {
+     "name": "Vedant Paranjape",
+     "role": "student"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1145/3729258",
+   "url": "https://doi.org/10.1145/3729258",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3729258"
+  },
+  {
+   "title": "A Concurrent Approach to String Transformation Synthesis",
+   "year": 2025,
+   "date": "2025-06-10",
+   "venue": "PLDI",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Yuantian Ding",
+     "role": "student"
+    },
+    {
+     "name": "Xiaokang Qiu",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiaokang"
+   ],
+   "doi": "10.1145/3729336",
+   "url": "https://doi.org/10.1145/3729336",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3729336",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.15015740"
+   ]
+  },
+  {
+   "title": "ZTD_JAVA: Mitigating Software Supply Chain Vulnerabilities via Zero-Trust Dependencies",
+   "year": 2025,
+   "date": "2025-04-26",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Paschal C. Amusuo"
+    },
+    {
+     "name": "Kyle A. Robinson"
+    },
+    {
+     "name": "Tanmay Singla"
+    },
+    {
+     "name": "Huiyun Peng"
+    },
+    {
+     "name": "Aravind Kumar Machiry"
+    },
+    {
+     "name": "Santiago Torres-Arias"
+    },
+    {
+     "name": "Laurent Simon"
+    },
+    {
+     "name": "James C. Davis",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "jamesdavis"
+   ],
+   "doi": "10.1109/icse55347.2025.00148",
+   "url": "https://doi.org/10.1109/icse55347.2025.00148",
+   "pdf": "https://arxiv.org/pdf/2310.14117"
+  },
+  {
+   "title": "Towards Understanding the Characteristics of Code Generation Errors Made by Large Language Models",
+   "year": 2025,
+   "date": "2025-04-26",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Zhijie Wang"
+    },
+    {
+     "name": "Zijie Zhou"
+    },
+    {
+     "name": "Da Song"
+    },
+    {
+     "name": "Yuheng Huang"
+    },
+    {
+     "name": "Shengmai Chen"
+    },
+    {
+     "name": "Lei Ma"
+    },
+    {
+     "name": "Tianyi Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tianyi_zhang"
+   ],
+   "doi": "10.1109/icse55347.2025.00180",
+   "url": "https://doi.org/10.1109/icse55347.2025.00180",
+   "pdf": "https://arxiv.org/pdf/2406.08731"
+  },
+  {
+   "title": "Fixing Large Language Models' Specification Misunderstanding for Better Code Generation",
+   "year": 2025,
+   "date": "2025-04-26",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Zhao Tian"
+    },
+    {
+     "name": "Junjie Chen"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1109/icse55347.2025.00108",
+   "url": "https://doi.org/10.1109/icse55347.2025.00108",
+   "pdf": "https://arxiv.org/pdf/2309.16120"
+  },
+  {
+   "title": "Enhancing Code Generation via Bidirectional Comment-Level Mutual Grounding",
+   "year": 2025,
+   "date": "2025-04-26",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Yifeng Di"
+    },
+    {
+     "name": "Tianyi Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tianyi_zhang"
+   ],
+   "doi": "10.1109/icse55347.2025.00165",
+   "url": "https://doi.org/10.1109/icse55347.2025.00165",
+   "pdf": "https://arxiv.org/pdf/2505.07768"
+  },
+  {
+   "title": "Show Me Why It’s Correct: Saving 1/3 of Debugging Time in Program Repair with Interactive Runtime Comparison",
+   "year": 2025,
+   "date": "2025-04-09",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Ruixin Wang"
+    },
+    {
+     "name": "Zhongkai Zhao"
+    },
+    {
+     "name": "Le Fang"
+    },
+    {
+     "name": "Nan Jiang"
+    },
+    {
+     "name": "Yiling Lou"
+    },
+    {
+     "name": "Lin Tan",
+     "role": "faculty"
+    },
+    {
+     "name": "Tianyi Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "lintan",
+    "tianyi_zhang"
+   ],
+   "doi": "10.1145/3720510",
+   "url": "https://doi.org/10.1145/3720510",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3720510",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.14921375"
+   ]
+  },
+  {
+   "title": "KestRel: Relational Verification using E-Graphs for Program Alignment",
+   "year": 2025,
+   "date": "2025-04-09",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Robert Dickerson"
+    },
+    {
+     "name": "Prasita Mukherjee",
+     "role": "student"
+    },
+    {
+     "name": "Benjamin Delaware",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "bendelaware"
+   ],
+   "doi": "10.1145/3720474",
+   "url": "https://doi.org/10.1145/3720474",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3720474",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.14942557"
+   ]
+  },
+  {
+   "title": "RT-BarnesHut: Accelerating Barnes-Hut Using Ray-Tracing Hardware",
+   "year": 2025,
+   "date": "2025-02-28",
+   "venue": "PPoPP",
+   "venue_full": "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Vani Nagarajan",
+     "role": "student"
+    },
+    {
+     "name": "Rohan Gangaraju",
+     "role": "student"
+    },
+    {
+     "name": "Kirshanthan Sundararajah",
+     "role": "student"
+    },
+    {
+     "name": "Artem Pelenitsyn",
+     "role": "student"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1145/3710848.3710885",
+   "url": "https://doi.org/10.1145/3710848.3710885",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3710848.3710885"
+  },
+  {
+   "title": "Derivative-Guided Symbolic Execution",
+   "year": 2025,
+   "date": "2025-01-07",
+   "venue": "POPL",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Yongwei Yuan",
+     "role": "student"
+    },
+    {
+     "name": "Zhe Zhou",
+     "role": "student"
+    },
+    {
+     "name": "Julia Belyakova",
+     "role": "student"
+    },
+    {
+     "name": "Suresh Jagannathan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "suresh"
+   ],
+   "doi": "10.1145/3704886",
+   "url": "https://doi.org/10.1145/3704886",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3704886",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.13800039"
+   ]
+  },
+  {
+   "title": "An Incremental Algorithm for Algebraic Program Analysis",
+   "year": 2025,
+   "date": "2025-01-07",
+   "venue": "POPL",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Chenyu Zhou"
+    },
+    {
+     "name": "Yuzhou Fang"
+    },
+    {
+     "name": "Jingbo Wang",
+     "role": "faculty"
+    },
+    {
+     "name": "Chao Wang"
+    }
+   ],
+   "faculty": [
+    "jingbowang"
+   ],
+   "doi": "10.1145/3704901",
+   "url": "https://doi.org/10.1145/3704901",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3704901"
+  },
+  {
+   "title": "Gradual C0: Symbolic Execution for Gradual Verification",
+   "year": 2024,
+   "date": "2024-12-31",
+   "venue": "TOPLAS",
+   "venue_full": "ACM Transactions on Programming Languages and Systems",
+   "authors": [
+    {
+     "name": "Jenna DiVincenzo",
+     "role": "faculty"
+    },
+    {
+     "name": "Ian McCormack"
+    },
+    {
+     "name": "Conrad Zimmerman"
+    },
+    {
+     "name": "Hemant Gouni"
+    },
+    {
+     "name": "Jacob Gorenburg"
+    },
+    {
+     "name": "Jan-Paul Ramos-Dávila"
+    },
+    {
+     "name": "Mona Zhang"
+    },
+    {
+     "name": "Joshua S. Sunshine"
+    },
+    {
+     "name": "Éric Tanter"
+    },
+    {
+     "name": "Jonathan Aldrich"
+    }
+   ],
+   "faculty": [
+    "divincenzo"
+   ],
+   "doi": "10.1145/3704808",
+   "url": "https://doi.org/10.1145/3704808"
+  },
+  {
+   "title": "ROCAS: Root Cause Analysis of Autonomous Driving Accidents via Cyber-Physical Co-mutation",
+   "year": 2024,
+   "date": "2024-10-27",
+   "venue": "ASE",
+   "venue_full": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "authors": [
+    {
+     "name": "Shiwei Feng"
+    },
+    {
+     "name": "Yapeng Ye"
+    },
+    {
+     "name": "Qingkai Shi"
+    },
+    {
+     "name": "Zhiyuan Cheng"
+    },
+    {
+     "name": "Xiangzhe Xu"
+    },
+    {
+     "name": "Siyuan Cheng"
+    },
+    {
+     "name": "Hongjun Choi"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3691620.3695530",
+   "url": "https://doi.org/10.1145/3691620.3695530"
+  },
+  {
+   "title": "Proof Automation with Large Language Models",
+   "year": 2024,
+   "date": "2024-10-27",
+   "venue": "ASE",
+   "venue_full": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "authors": [
+    {
+     "name": "Minghai Lu"
+    },
+    {
+     "name": "Benjamin Delaware",
+     "role": "faculty"
+    },
+    {
+     "name": "Tianyi Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "bendelaware",
+    "tianyi_zhang"
+   ],
+   "doi": "10.1145/3691620.3695521",
+   "url": "https://doi.org/10.1145/3691620.3695521"
+  },
+  {
+   "title": "FAIL: Analyzing Software Failures from the News Using LLMs",
+   "year": 2024,
+   "date": "2024-10-27",
+   "venue": "ASE",
+   "venue_full": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "authors": [
+    {
+     "name": "Dharun Anandayuvaraj",
+     "role": "student"
+    },
+    {
+     "name": "Matthew Campbell"
+    },
+    {
+     "name": "Arav Tewari"
+    },
+    {
+     "name": "James C. Davis",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "jamesdavis"
+   ],
+   "doi": "10.1145/3691620.3695022",
+   "url": "https://doi.org/10.1145/3691620.3695022",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.13376569"
+   ]
+  },
+  {
+   "title": "Specializing Data Access in a Distributed File System (Generative Pearl)",
+   "year": 2024,
+   "date": "2024-10-21",
+   "venue": "GPCE",
+   "venue_full": "ACM SIGPLAN International Conference on Generative Programming: Concepts and Experiences (GPCE)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Pratyush Das",
+     "role": "student"
+    },
+    {
+     "name": "Anxhelo Xhebraj"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3689484.3690736",
+   "url": "https://doi.org/10.1145/3689484.3690736",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3689484.3690736"
+  },
+  {
+   "title": "SparseAuto: An Auto-scheduler for Sparse Tensor Computations using Recursive Loop Nest Restructuring",
+   "year": 2024,
+   "date": "2024-10-08",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Adhitha Dias",
+     "role": "student"
+    },
+    {
+     "name": "Logan S. Anderson"
+    },
+    {
+     "name": "Kirshanthan Sundararajah",
+     "role": "student"
+    },
+    {
+     "name": "Artem Pelenitsyn",
+     "role": "student"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1145/3689730",
+   "url": "https://doi.org/10.1145/3689730",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3689730",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.12663031"
+   ]
+  },
+  {
+   "title": "Automated Robustness Verification of Concurrent Data Structure Libraries against Relaxed Memory Models",
+   "year": 2024,
+   "date": "2024-10-08",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Kartik Nagar",
+     "role": "student"
+    },
+    {
+     "name": "Anmol Sahoo",
+     "role": "student"
+    },
+    {
+     "name": "Romit Roy Chowdhury"
+    },
+    {
+     "name": "Suresh Jagannathan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "suresh"
+   ],
+   "doi": "10.1145/3689802",
+   "url": "https://doi.org/10.1145/3689802",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3689802",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.13626194"
+   ]
+  },
+  {
+   "title": "Interoperability in Deep Learning: A User Survey and Failure Analysis of ONNX Model Converters",
+   "year": 2024,
+   "date": "2024-09-11",
+   "venue": "ISSTA",
+   "venue_full": "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)",
+   "authors": [
+    {
+     "name": "Purvish Jajal"
+    },
+    {
+     "name": "Wenxin Jiang",
+     "role": "student"
+    },
+    {
+     "name": "Arav Tewari"
+    },
+    {
+     "name": "Erik Kocinare"
+    },
+    {
+     "name": "Joseph Woo"
+    },
+    {
+     "name": "Anusha Sarraf"
+    },
+    {
+     "name": "Yung-Hsiang Lu"
+    },
+    {
+     "name": "George K. Thiruvathukal"
+    },
+    {
+     "name": "James C. Davis",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "jamesdavis"
+   ],
+   "doi": "10.1145/3650212.3680374",
+   "url": "https://doi.org/10.1145/3650212.3680374"
+  },
+  {
+   "title": "Define-Use Guided Path Exploration for Better Forced Execution",
+   "year": 2024,
+   "date": "2024-09-11",
+   "venue": "ISSTA",
+   "venue_full": "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)",
+   "authors": [
+    {
+     "name": "Dongnan He"
+    },
+    {
+     "name": "Dongchen Xie"
+    },
+    {
+     "name": "Yujie Wang"
+    },
+    {
+     "name": "Wei You"
+    },
+    {
+     "name": "Bin Liang"
+    },
+    {
+     "name": "Jianjun Huang"
+    },
+    {
+     "name": "Wenchang Shi"
+    },
+    {
+     "name": "Zhuo Zhang"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3650212.3652128",
+   "url": "https://doi.org/10.1145/3650212.3652128",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.12669303"
+   ]
+  },
+  {
+   "title": "Automated Deep Learning Optimization via DSL-Based Source Code Transformation",
+   "year": 2024,
+   "date": "2024-09-11",
+   "venue": "ISSTA",
+   "venue_full": "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)",
+   "authors": [
+    {
+     "name": "Ruixin Wang"
+    },
+    {
+     "name": "Minghai Lu"
+    },
+    {
+     "name": "Cody Hao Yu"
+    },
+    {
+     "name": "Y.-P. Lai"
+    },
+    {
+     "name": "Tianyi Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tianyi_zhang"
+   ],
+   "doi": "10.1145/3650212.3652143",
+   "url": "https://doi.org/10.1145/3650212.3652143"
+  },
+  {
+   "title": "On the Contents and Utility of IoT Cybersecurity Guidelines",
+   "year": 2024,
+   "date": "2024-07-12",
+   "venue": "FSE",
+   "venue_full": "Proceedings of the ACM on Software Engineering",
+   "authors": [
+    {
+     "name": "Jesse Chen"
+    },
+    {
+     "name": "Dharun Anandayuvaraj",
+     "role": "student"
+    },
+    {
+     "name": "James C. Davis",
+     "role": "faculty"
+    },
+    {
+     "name": "Sazzadur Rahaman"
+    }
+   ],
+   "faculty": [
+    "jamesdavis"
+   ],
+   "doi": "10.1145/3660770",
+   "url": "https://doi.org/10.1145/3660770",
+   "pdf": "https://arxiv.org/pdf/2310.01653"
+  },
+  {
+   "title": "Do Large Language Models Pay Similar Attention Like Human Programmers When Generating Code?",
+   "year": 2024,
+   "date": "2024-07-12",
+   "venue": "FSE",
+   "venue_full": "Proceedings of the ACM on Software Engineering",
+   "authors": [
+    {
+     "name": "Bonan Kou"
+    },
+    {
+     "name": "Shengmai Chen"
+    },
+    {
+     "name": "Zhijie Wang"
+    },
+    {
+     "name": "Lei Ma"
+    },
+    {
+     "name": "Tianyi Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tianyi_zhang"
+   ],
+   "doi": "10.1145/3660807",
+   "url": "https://doi.org/10.1145/3660807"
+  },
+  {
+   "title": "CodeArt: Better Code Models by Attention Regularization When Symbols Are Lacking",
+   "year": 2024,
+   "date": "2024-07-12",
+   "venue": "FSE",
+   "venue_full": "Proceedings of the ACM on Software Engineering",
+   "authors": [
+    {
+     "name": "Zian Su"
+    },
+    {
+     "name": "Xiangzhe Xu"
+    },
+    {
+     "name": "Ziyang Huang"
+    },
+    {
+     "name": "Zhuo Zhang"
+    },
+    {
+     "name": "Yapeng Ye"
+    },
+    {
+     "name": "Jianjun Huang"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3643752",
+   "url": "https://doi.org/10.1145/3643752",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3643752"
+  },
+  {
+   "title": "Decide: Knowledge-Based Version Incompatibility Detection in Deep Learning Stacks",
+   "year": 2024,
+   "date": "2024-07-10",
+   "venue": "FSE",
+   "venue_full": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "authors": [
+    {
+     "name": "Zihan Zhou"
+    },
+    {
+     "name": "Zhongkai Zhao"
+    },
+    {
+     "name": "Bonan Kou"
+    },
+    {
+     "name": "Tianyi Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tianyi_zhang"
+   ],
+   "doi": "10.1145/3663529.3663796",
+   "url": "https://doi.org/10.1145/3663529.3663796",
+   "pdf": "https://arxiv.org/pdf/2408.02133"
+  },
+  {
+   "title": "Garbage Collection for Mostly Serialized Heaps",
+   "year": 2024,
+   "date": "2024-06-20",
+   "venue": "ISMM",
+   "venue_full": "ACM SIGPLAN International Symposium on Memory Management (ISMM)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Chaitanya S. Koparkar"
+    },
+    {
+     "name": "Vidush Singhal",
+     "role": "student"
+    },
+    {
+     "name": "Aditya Gupta"
+    },
+    {
+     "name": "Mike Rainey"
+    },
+    {
+     "name": "Michael Vollmer"
+    },
+    {
+     "name": "Artem Pelenitsyn",
+     "role": "student"
+    },
+    {
+     "name": "Sam Tobin-Hochstadt"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    },
+    {
+     "name": "Ryan Newton"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1145/3652024.3665512",
+   "url": "https://doi.org/10.1145/3652024.3665512",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3652024.3665512"
+  },
+  {
+   "title": "A HAT Trick: Automatically Verifying Representation Invariants using Symbolic Finite Automata",
+   "year": 2024,
+   "date": "2024-06-20",
+   "venue": "PLDI",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Zhe Zhou",
+     "role": "student"
+    },
+    {
+     "name": "Qianchuan Ye",
+     "role": "student"
+    },
+    {
+     "name": "Benjamin Delaware",
+     "role": "faculty"
+    },
+    {
+     "name": "Suresh Jagannathan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "bendelaware",
+    "suresh"
+   ],
+   "doi": "10.1145/3656433",
+   "url": "https://doi.org/10.1145/3656433",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3656433",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.10806685"
+   ]
+  },
+  {
+   "title": "Taypsi: Static Enforcement of Privacy Policies for Policy-Agnostic Oblivious Computation",
+   "year": 2024,
+   "date": "2024-04-29",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Qianchuan Ye",
+     "role": "student"
+    },
+    {
+     "name": "Benjamin Delaware",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "bendelaware"
+   ],
+   "doi": "10.1145/3649861",
+   "url": "https://doi.org/10.1145/3649861",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3649861",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.10443795"
+   ]
+  },
+  {
+   "title": "ParDiff: Practical Static Differential Analysis of Network Protocol Parsers",
+   "year": 2024,
+   "date": "2024-04-29",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Mingwei Zheng"
+    },
+    {
+     "name": "Qingkai Shi"
+    },
+    {
+     "name": "Xuwei Liu"
+    },
+    {
+     "name": "Xiangzhe Xu"
+    },
+    {
+     "name": "Le Yu"
+    },
+    {
+     "name": "Congyu Liu"
+    },
+    {
+     "name": "Guannan Wei",
+     "role": "student"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3649854",
+   "url": "https://doi.org/10.1145/3649854",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3649854"
+  },
+  {
+   "title": "FuzzInMem: Fuzzing Programs via In-memory Structures",
+   "year": 2024,
+   "date": "2024-04-12",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Xuwei Liu"
+    },
+    {
+     "name": "Wei You"
+    },
+    {
+     "name": "Yapeng Ye"
+    },
+    {
+     "name": "Zhuo Zhang"
+    },
+    {
+     "name": "Jianjun Huang"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3597503.3639172",
+   "url": "https://doi.org/10.1145/3597503.3639172",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3597503.3639172"
+  },
+  {
+   "title": "Sound Gradual Verification with Symbolic Execution",
+   "year": 2024,
+   "date": "2024-01-02",
+   "venue": "POPL",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Conrad Zimmerman"
+    },
+    {
+     "name": "Jenna DiVincenzo",
+     "role": "faculty"
+    },
+    {
+     "name": "Jonathan Aldrich"
+    }
+   ],
+   "faculty": [
+    "divincenzo"
+   ],
+   "doi": "10.1145/3632927",
+   "url": "https://doi.org/10.1145/3632927",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3632927"
+  },
+  {
+   "title": "Polymorphic Reachability Types: Tracking Freshness, Aliasing, and Separation in Higher-Order Generic Programs",
+   "year": 2024,
+   "date": "2024-01-02",
+   "venue": "POPL",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Guannan Wei",
+     "role": "student"
+    },
+    {
+     "name": "Oliver Bračevac",
+     "role": "student"
+    },
+    {
+     "name": "Songlin Jia",
+     "role": "student"
+    },
+    {
+     "name": "Yuyan Bao"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3632856",
+   "url": "https://doi.org/10.1145/3632856",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3632856"
+  },
+  {
+   "title": "Flan: An Expressive and Efficient Datalog Compiler for Program Analysis",
+   "year": 2024,
+   "date": "2024-01-02",
+   "venue": "POPL",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Supun Abeysinghe",
+     "role": "student"
+    },
+    {
+     "name": "Anxhelo Xhebraj"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3632928",
+   "url": "https://doi.org/10.1145/3632928",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3632928"
+  },
+  {
+   "title": "Enhanced Enumeration Techniques for Syntax-Guided Synthesis of Bit-Vector Manipulations",
+   "year": 2024,
+   "date": "2024-01-02",
+   "venue": "POPL",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Yuantian Ding",
+     "role": "student"
+    },
+    {
+     "name": "Xiaokang Qiu",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiaokang"
+   ],
+   "doi": "10.1145/3632913",
+   "url": "https://doi.org/10.1145/3632913",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3632913",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.10126640"
+   ]
+  },
+  {
+   "title": "Optimizing Layout of Recursive Datatypes with Marmoset: Or, Algorithms {+} Data Layouts {=} Efficient Programs",
+   "year": 2024,
+   "date": "2024-01-01",
+   "venue": "ECOOP",
+   "venue_full": "DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)",
+   "authors": [
+    {
+     "name": "Vidush Singhal",
+     "role": "student"
+    },
+    {
+     "name": "Chaitanya S. Koparkar"
+    },
+    {
+     "name": "Zullo, Joseph"
+    },
+    {
+     "name": "Artem Pelenitsyn",
+     "role": "student"
+    },
+    {
+     "name": "Michael Vollmer"
+    },
+    {
+     "name": "Mike Rainey"
+    },
+    {
+     "name": "Ryan Newton"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.4230/lipics.ecoop.2024.38",
+   "url": "https://doi.org/10.4230/lipics.ecoop.2024.38",
+   "pdf": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol313-ecoop2024/LIPIcs.ECOOP.2024.38/LIPIcs.ECOOP.2024.38.pdf",
+   "artifacts": [
+    "https://doi.org/10.4230/darts.10.2.21"
+   ]
+  },
+  {
+   "title": "Reflecting on the Use of the Policy-Process-Product Theory in Empirical Software Engineering",
+   "year": 2023,
+   "date": "2023-11-30",
+   "venue": "FSE",
+   "venue_full": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "authors": [
+    {
+     "name": "Kelechi G. Kalu"
+    },
+    {
+     "name": "Taylor R. Schorlemmer"
+    },
+    {
+     "name": "Sophie Chen"
+    },
+    {
+     "name": "Kyle A. Robinson"
+    },
+    {
+     "name": "Erik Kocinare"
+    },
+    {
+     "name": "James C. Davis",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "jamesdavis"
+   ],
+   "doi": "10.1145/3611643.3613075",
+   "url": "https://doi.org/10.1145/3611643.3613075",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3611643.3613075"
+  },
+  {
+   "title": "PEM: Representing Binary Program Semantics for Similarity Analysis via a Probabilistic Execution Model",
+   "year": 2023,
+   "date": "2023-11-30",
+   "venue": "FSE",
+   "venue_full": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "authors": [
+    {
+     "name": "Xiangzhe Xu"
+    },
+    {
+     "name": "Zhou Xuan"
+    },
+    {
+     "name": "Shiwei Feng"
+    },
+    {
+     "name": "Siyuan Cheng"
+    },
+    {
+     "name": "Yapeng Ye"
+    },
+    {
+     "name": "Qingkai Shi"
+    },
+    {
+     "name": "Guanhong Tao"
+    },
+    {
+     "name": "Le Yu"
+    },
+    {
+     "name": "Zhuo Zhang"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3611643.3616301",
+   "url": "https://doi.org/10.1145/3611643.3616301",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3611643.3616301"
+  },
+  {
+   "title": "Knowledge-Based Version Incompatibility Detection for Deep Learning",
+   "year": 2023,
+   "date": "2023-11-30",
+   "venue": "FSE",
+   "venue_full": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "authors": [
+    {
+     "name": "Zhongkai Zhao"
+    },
+    {
+     "name": "Bonan Kou"
+    },
+    {
+     "name": "Mohamed Yilmaz Ibrahim"
+    },
+    {
+     "name": "Muhao Chen"
+    },
+    {
+     "name": "Tianyi Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tianyi_zhang"
+   ],
+   "doi": "10.1145/3611643.3616364",
+   "url": "https://doi.org/10.1145/3611643.3616364",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3611643.3616364"
+  },
+  {
+   "title": "Graph IRs for Impure Higher-Order Languages: Making Aggressive Optimizations Affordable with Precise Effect Dependencies",
+   "year": 2023,
+   "date": "2023-10-16",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Oliver Bračevac",
+     "role": "student"
+    },
+    {
+     "name": "Guannan Wei",
+     "role": "student"
+    },
+    {
+     "name": "Songlin Jia",
+     "role": "student"
+    },
+    {
+     "name": "Supun Abeysinghe",
+     "role": "student"
+    },
+    {
+     "name": "Yuxuan Jiang"
+    },
+    {
+     "name": "Yuyan Bao"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3622813",
+   "url": "https://doi.org/10.1145/3622813",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3622813"
+  },
+  {
+   "title": "Explainable Program Synthesis by Localizing Specifications",
+   "year": 2023,
+   "date": "2023-10-16",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Amirmohammad Nazari"
+    },
+    {
+     "name": "Yifei Huang"
+    },
+    {
+     "name": "Roopsha Samanta",
+     "role": "faculty"
+    },
+    {
+     "name": "Arjun Radhakrishna"
+    },
+    {
+     "name": "Mukund Raghothaman"
+    }
+   ],
+   "faculty": [
+    "roopsha"
+   ],
+   "doi": "10.1145/3622874",
+   "url": "https://doi.org/10.1145/3622874",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3622874",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.8048550"
+   ]
+  },
+  {
+   "title": "Systematically Detecting Packet Validation Vulnerabilities in Embedded Network Stacks",
+   "year": 2023,
+   "date": "2023-09-11",
+   "venue": "ASE",
+   "venue_full": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "authors": [
+    {
+     "name": "Paschal C. Amusuo"
+    },
+    {
+     "name": "Ricardo Andrés Calvo Méndez"
+    },
+    {
+     "name": "Zhongwei Xu"
+    },
+    {
+     "name": "Aravind Kumar Machiry"
+    },
+    {
+     "name": "James C. Davis",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "jamesdavis"
+   ],
+   "doi": "10.1109/ase56229.2023.00095",
+   "url": "https://doi.org/10.1109/ase56229.2023.00095",
+   "pdf": "https://arxiv.org/pdf/2308.10965"
+  },
+  {
+   "title": "Software Entity Recognition with Noise-Robust Learning",
+   "year": 2023,
+   "date": "2023-09-11",
+   "venue": "ASE",
+   "venue_full": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "authors": [
+    {
+     "name": "Tai Duc Nguyen"
+    },
+    {
+     "name": "Yifeng Di"
+    },
+    {
+     "name": "Joohan Lee"
+    },
+    {
+     "name": "Muhao Chen"
+    },
+    {
+     "name": "Tianyi Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tianyi_zhang"
+   ],
+   "doi": "10.1109/ase56229.2023.00203",
+   "url": "https://doi.org/10.1109/ase56229.2023.00203",
+   "pdf": "https://arxiv.org/pdf/2308.10564"
+  },
+  {
+   "title": "NodeRT: Detecting Races in Node.js Applications Practically",
+   "year": 2023,
+   "date": "2023-07-12",
+   "venue": "ISSTA",
+   "venue_full": "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)",
+   "authors": [
+    {
+     "name": "Jingyao Zhou"
+    },
+    {
+     "name": "Lei Xu"
+    },
+    {
+     "name": "Gongzheng Lu"
+    },
+    {
+     "name": "Weifeng Zhang"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3597926.3598139",
+   "url": "https://doi.org/10.1145/3597926.3598139",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3597926.3598139"
+  },
+  {
+   "title": "Improving Binary Code Similarity Transformer Models by Semantics-Driven Instruction Deemphasis",
+   "year": 2023,
+   "date": "2023-07-12",
+   "venue": "ISSTA",
+   "venue_full": "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)",
+   "authors": [
+    {
+     "name": "Xiangzhe Xu"
+    },
+    {
+     "name": "Shiwei Feng"
+    },
+    {
+     "name": "Yapeng Ye"
+    },
+    {
+     "name": "Guangyu Shen"
+    },
+    {
+     "name": "Zian Su"
+    },
+    {
+     "name": "Siyuan Cheng"
+    },
+    {
+     "name": "Guanhong Tao"
+    },
+    {
+     "name": "Qingkai Shi"
+    },
+    {
+     "name": "Zhuo Zhang"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3597926.3598121",
+   "url": "https://doi.org/10.1145/3597926.3598121",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3597926.3598121"
+  },
+  {
+   "title": "Towards Automated Identification of Layering Violations in Embedded Applications (WIP)",
+   "year": 2023,
+   "date": "2023-06-13",
+   "venue": "LCTES",
+   "venue_full": "ACM SIGPLAN/SIGBED Conference on Languages, Compilers, and Tools for Embedded Systems (LCTES)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Mingjie Shen"
+    },
+    {
+     "name": "James C. Davis",
+     "role": "faculty"
+    },
+    {
+     "name": "Aravind Kumar Machiry"
+    }
+   ],
+   "faculty": [
+    "jamesdavis"
+   ],
+   "doi": "10.1145/3589610.3596271",
+   "url": "https://doi.org/10.1145/3589610.3596271",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3589610.3596271",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.7921795"
+   ]
+  },
+  {
+   "title": "Trace-Guided Inductive Synthesis of Recursive Functional Programs",
+   "year": 2023,
+   "date": "2023-06-06",
+   "venue": "PLDI",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Yongwei Yuan",
+     "role": "student"
+    },
+    {
+     "name": "Arjun Radhakrishna"
+    },
+    {
+     "name": "Roopsha Samanta",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "roopsha"
+   ],
+   "doi": "10.1145/3591255",
+   "url": "https://doi.org/10.1145/3591255",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3591255",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.7713149"
+   ]
+  },
+  {
+   "title": "Taype: A Policy-Agnostic Language for Oblivious Computation",
+   "year": 2023,
+   "date": "2023-06-06",
+   "venue": "PLDI",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Qianchuan Ye",
+     "role": "student"
+    },
+    {
+     "name": "Benjamin Delaware",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "bendelaware"
+   ],
+   "doi": "10.1145/3591261",
+   "url": "https://doi.org/10.1145/3591261",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3591261",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.7679451"
+   ]
+  },
+  {
+   "title": "ImageEye: Batch Image Processing using Program Synthesis",
+   "year": 2023,
+   "date": "2023-06-06",
+   "venue": "PLDI",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Celeste Barnaby"
+    },
+    {
+     "name": "Qiaochu Chen"
+    },
+    {
+     "name": "Roopsha Samanta",
+     "role": "faculty"
+    },
+    {
+     "name": "Işıl Dillig"
+    }
+   ],
+   "faculty": [
+    "roopsha"
+   ],
+   "doi": "10.1145/3591248",
+   "url": "https://doi.org/10.1145/3591248",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3591248"
+  },
+  {
+   "title": "Covering All the Bases: Type-Based Verification of Test Input Generators",
+   "year": 2023,
+   "date": "2023-06-06",
+   "venue": "PLDI",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Zhe Zhou",
+     "role": "student"
+    },
+    {
+     "name": "Ashish Mishra",
+     "role": "student"
+    },
+    {
+     "name": "Benjamin Delaware",
+     "role": "faculty"
+    },
+    {
+     "name": "Suresh Jagannathan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "bendelaware",
+    "suresh"
+   ],
+   "doi": "10.1145/3591271",
+   "url": "https://doi.org/10.1145/3591271",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3591271",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.7703045"
+   ]
+  },
+  {
+   "title": "KNOD: Domain Knowledge Distilled Tree Decoder for Automated Program Repair",
+   "year": 2023,
+   "date": "2023-05-01",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Nan Jiang"
+    },
+    {
+     "name": "Thibaud Lutellier"
+    },
+    {
+     "name": "Yiling Lou"
+    },
+    {
+     "name": "Lin Tan"
+    },
+    {
+     "name": "Dan Goldwasser"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1109/icse48619.2023.00111",
+   "url": "https://doi.org/10.1109/icse48619.2023.00111",
+   "pdf": "https://arxiv.org/pdf/2302.01857",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.7635803"
+   ]
+  },
+  {
+   "title": "Compiling Parallel Symbolic Execution with Continuations",
+   "year": 2023,
+   "date": "2023-05-01",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Guannan Wei",
+     "role": "student"
+    },
+    {
+     "name": "Songlin Jia",
+     "role": "student"
+    },
+    {
+     "name": "Ruiqi Gao"
+    },
+    {
+     "name": "Haotian Deng"
+    },
+    {
+     "name": "Shangyin Tan",
+     "role": "student"
+    },
+    {
+     "name": "Oliver Bračevac",
+     "role": "student"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1109/icse48619.2023.00116",
+   "url": "https://doi.org/10.1109/icse48619.2023.00116"
+  },
+  {
+   "title": "BFTDETECTOR: Automatic Detection of Business Flow Tampering for Digital Content Service",
+   "year": 2023,
+   "date": "2023-05-01",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "I Luk Kim"
+    },
+    {
+     "name": "Weihang Wang"
+    },
+    {
+     "name": "Yonghwi Kwon"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1109/icse48619.2023.00048",
+   "url": "https://doi.org/10.1109/icse48619.2023.00048",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.7638816"
+   ]
+  },
+  {
+   "title": "Automated Summarization of Stack Overflow Posts",
+   "year": 2023,
+   "date": "2023-05-01",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Bonan Kou"
+    },
+    {
+     "name": "Muhao Chen"
+    },
+    {
+     "name": "Tianyi Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tianyi_zhang"
+   ],
+   "doi": "10.1109/icse48619.2023.00158",
+   "url": "https://doi.org/10.1109/icse48619.2023.00158",
+   "pdf": "https://arxiv.org/pdf/2305.16680"
+  },
+  {
+   "title": "An Empirical Study of Pre-Trained Model Reuse in the Hugging Face Deep Learning Model Registry",
+   "year": 2023,
+   "date": "2023-05-01",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Wenxin Jiang",
+     "role": "student"
+    },
+    {
+     "name": "Nicholas M. Synovic"
+    },
+    {
+     "name": "Matt Hyatt"
+    },
+    {
+     "name": "Taylor R. Schorlemmer"
+    },
+    {
+     "name": "Rohan Sethi"
+    },
+    {
+     "name": "Yung-Hsiang Lu"
+    },
+    {
+     "name": "George K. Thiruvathukal"
+    },
+    {
+     "name": "James C. Davis",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "jamesdavis"
+   ],
+   "doi": "10.1109/icse48619.2023.00206",
+   "url": "https://doi.org/10.1109/icse48619.2023.00206",
+   "pdf": "https://arxiv.org/pdf/2303.02552",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.7623127"
+   ]
+  },
+  {
+   "title": "Synthesis of Distributed Agreement-Based Systems with Efficiently-Decidable Verification",
+   "year": 2023,
+   "date": "2023-04-20",
+   "venue": "TACAS",
+   "venue_full": "Lecture notes in computer science",
+   "authors": [
+    {
+     "name": "Nouraldin Jaber",
+     "role": "student"
+    },
+    {
+     "name": "Christopher Wagner"
+    },
+    {
+     "name": "Swen Jacobs"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    },
+    {
+     "name": "Roopsha Samanta",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "milind",
+    "roopsha"
+   ],
+   "doi": "10.1007/978-3-031-30820-8_19",
+   "url": "https://doi.org/10.1007/978-3-031-30820-8_19",
+   "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-031-30820-8_19.pdf",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.7497462"
+   ]
+  },
+  {
+   "title": "Enabling Bounded Verification of Doubly-Unbounded Distributed Agreement-Based Systems via Bounded Regions",
+   "year": 2023,
+   "date": "2023-04-06",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Christopher Wagner"
+    },
+    {
+     "name": "Nouraldin Jaber",
+     "role": "student"
+    },
+    {
+     "name": "Roopsha Samanta",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "roopsha"
+   ],
+   "doi": "10.1145/3586033",
+   "url": "https://doi.org/10.1145/3586033",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3586033",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.7509011"
+   ]
+  },
+  {
+   "title": "Coyote: A Compiler for Vectorizing Encrypted Arithmetic Circuits",
+   "year": 2023,
+   "date": "2023-03-25",
+   "venue": "ASPLOS",
+   "venue_full": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Raghav Malik",
+     "role": "student"
+    },
+    {
+     "name": "Kabir Sheth"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1145/3582016.3582057",
+   "url": "https://doi.org/10.1145/3582016.3582057",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3582016.3582057"
+  },
+  {
+   "title": "HyBF: A Hybrid Branch Fusion Strategy for Code Size Reduction",
+   "year": 2023,
+   "date": "2023-02-17",
+   "venue": "CC",
+   "venue_full": "ACM SIGPLAN International Conference on Compiler Construction (CC)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Rodrigo C. O. Rocha"
+    },
+    {
+     "name": "Charitha Saumya",
+     "role": "student"
+    },
+    {
+     "name": "Kirshanthan Sundararajah",
+     "role": "student"
+    },
+    {
+     "name": "Pavlos Petoumenos"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    },
+    {
+     "name": "Michael F. P. O’boyle"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1145/3578360.3580267",
+   "url": "https://doi.org/10.1145/3578360.3580267",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3578360.3580267",
+   "artifacts": [
+    "https://doi.org/10.6084/m9.figshare.21976358"
+   ]
+  },
+  {
+   "title": "Comparative Synthesis: Learning Near-Optimal Network Designs by Query",
+   "year": 2023,
+   "date": "2023-01-09",
+   "venue": "POPL",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Yanjun Wang",
+     "role": "student"
+    },
+    {
+     "name": "Zixuan Li"
+    },
+    {
+     "name": "Chuan Jiang"
+    },
+    {
+     "name": "Xiaokang Qiu",
+     "role": "faculty"
+    },
+    {
+     "name": "Sanjay Rao"
+    }
+   ],
+   "faculty": [
+    "xiaokang"
+   ],
+   "doi": "10.1145/3571197",
+   "url": "https://doi.org/10.1145/3571197",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3571197"
+  },
+  {
+   "title": "A Type-Based Approach to Divide-and-Conquer Recursion in Coq",
+   "year": 2023,
+   "date": "2023-01-09",
+   "venue": "POPL",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Pedro Abreu",
+     "role": "student"
+    },
+    {
+     "name": "Benjamin Delaware",
+     "role": "faculty"
+    },
+    {
+     "name": "Alex Hubers"
+    },
+    {
+     "name": "Christa Jenkins"
+    },
+    {
+     "name": "J. Garrett Morris"
+    },
+    {
+     "name": "Aaron Stump"
+    }
+   ],
+   "faculty": [
+    "bendelaware"
+   ],
+   "doi": "10.1145/3571196",
+   "url": "https://doi.org/10.1145/3571196",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3571196",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.14757080"
+   ]
+  },
+  {
+   "title": "Bootstrapping Library-Based Synthesis",
+   "year": 2022,
+   "date": "2022-12-02",
+   "venue": "SAS",
+   "venue_full": "Lecture notes in computer science",
+   "authors": [
+    {
+     "name": "Kangjing Huang",
+     "role": "student"
+    },
+    {
+     "name": "Xiaokang Qiu",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiaokang"
+   ],
+   "doi": "10.1007/978-3-031-22308-2_13",
+   "url": "https://doi.org/10.1007/978-3-031-22308-2_13",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.7009050"
+   ]
+  },
+  {
+   "title": "RHLE: Modular Deductive Verification of Relational ∀∃ Properties",
+   "year": 2022,
+   "date": "2022-11-25",
+   "venue": "APLAS",
+   "venue_full": "Lecture notes in computer science",
+   "authors": [
+    {
+     "name": "Robert F. Dickerson"
+    },
+    {
+     "name": "Qianchuan Ye",
+     "role": "student"
+    },
+    {
+     "name": "Michael K. Zhang"
+    },
+    {
+     "name": "Benjamin Delaware",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "bendelaware"
+   ],
+   "doi": "10.1007/978-3-031-21037-2_4",
+   "url": "https://doi.org/10.1007/978-3-031-21037-2_4",
+   "pdf": "https://arxiv.org/pdf/2002.02904"
+  },
+  {
+   "title": "Testing of autonomous driving systems: where are we and where should we go?",
+   "year": 2022,
+   "date": "2022-11-07",
+   "venue": "FSE",
+   "venue_full": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "authors": [
+    {
+     "name": "Guannan Lou"
+    },
+    {
+     "name": "Yao Deng"
+    },
+    {
+     "name": "Xi Zheng"
+    },
+    {
+     "name": "Mengshi Zhang"
+    },
+    {
+     "name": "Tianyi Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tianyi_zhang"
+   ],
+   "doi": "10.1145/3540250.3549111",
+   "url": "https://doi.org/10.1145/3540250.3549111"
+  },
+  {
+   "title": "Scenario-based test reduction and prioritization for multi-module autonomous driving systems",
+   "year": 2022,
+   "date": "2022-11-07",
+   "venue": "FSE",
+   "venue_full": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "authors": [
+    {
+     "name": "Yao Deng"
+    },
+    {
+     "name": "Xi Zheng"
+    },
+    {
+     "name": "Mengshi Zhang"
+    },
+    {
+     "name": "Guannan Lou"
+    },
+    {
+     "name": "Tianyi Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tianyi_zhang"
+   ],
+   "doi": "10.1145/3540250.3549152",
+   "url": "https://doi.org/10.1145/3540250.3549152",
+   "pdf": "https://arxiv.org/pdf/2209.01546"
+  },
+  {
+   "title": "Reflections on software failure analysis",
+   "year": 2022,
+   "date": "2022-11-07",
+   "venue": "FSE",
+   "venue_full": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "authors": [
+    {
+     "name": "Paschal C. Amusuo"
+    },
+    {
+     "name": "Aishwarya Sharma"
+    },
+    {
+     "name": "Siddharth R. Rao"
+    },
+    {
+     "name": "Abbey Vincent"
+    },
+    {
+     "name": "James C. Davis",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "jamesdavis"
+   ],
+   "doi": "10.1145/3540250.3560879",
+   "url": "https://doi.org/10.1145/3540250.3560879",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3540250.3560879"
+  },
+  {
+   "title": "Discrepancies among pre-trained deep neural networks: a new threat to model zoo reliability",
+   "year": 2022,
+   "date": "2022-11-07",
+   "venue": "FSE",
+   "venue_full": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "authors": [
+    {
+     "name": "Diego Montes"
+    },
+    {
+     "name": "Pongpatapee Peerapatanapokin"
+    },
+    {
+     "name": "Jeff Schultz"
+    },
+    {
+     "name": "Chengjun Guo"
+    },
+    {
+     "name": "Wenxin Jiang",
+     "role": "student"
+    },
+    {
+     "name": "James C. Davis",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "jamesdavis"
+   ],
+   "doi": "10.1145/3540250.3560881",
+   "url": "https://doi.org/10.1145/3540250.3560881",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3540250.3560881"
+  },
+  {
+   "title": "UniRec: a unimodular-like framework for nested recursions and loops",
+   "year": 2022,
+   "date": "2022-10-31",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Kirshanthan Sundararajah",
+     "role": "student"
+    },
+    {
+     "name": "Charitha Saumya",
+     "role": "student"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1145/3563333",
+   "url": "https://doi.org/10.1145/3563333",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3563333"
+  },
+  {
+   "title": "Specification-guided component-based synthesis from effectful libraries",
+   "year": 2022,
+   "date": "2022-10-31",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Ashish Mishra",
+     "role": "student"
+    },
+    {
+     "name": "Suresh Jagannathan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "suresh"
+   ],
+   "doi": "10.1145/3563310",
+   "url": "https://doi.org/10.1145/3563310",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3563310"
+  },
+  {
+   "title": "Snapshot Metrics Are Not Enough: Analyzing Software Repositories with Longitudinal Metrics",
+   "year": 2022,
+   "date": "2022-10-10",
+   "venue": "ASE",
+   "venue_full": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "authors": [
+    {
+     "name": "Nicholas M. Synovic"
+    },
+    {
+     "name": "Matt Hyatt"
+    },
+    {
+     "name": "Rohan Sethi"
+    },
+    {
+     "name": "Sohini Thota"
+    },
+    {
+     "name": "Shilpika"
+    },
+    {
+     "name": "Allan J. Miller"
+    },
+    {
+     "name": "Wenxin Jiang",
+     "role": "student"
+    },
+    {
+     "name": "Emmanuel S. Amobi"
+    },
+    {
+     "name": "Austin Pinderski"
+    },
+    {
+     "name": "Konstantin Läufer"
+    },
+    {
+     "name": "Nicholas J. Hayward"
+    },
+    {
+     "name": "Neil Klingensmith"
+    },
+    {
+     "name": "James C. Davis",
+     "role": "faculty"
+    },
+    {
+     "name": "George K. Thiruvathukal"
+    }
+   ],
+   "faculty": [
+    "jamesdavis"
+   ],
+   "doi": "10.1145/3551349.3559517",
+   "url": "https://doi.org/10.1145/3551349.3559517",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3551349.3559517"
+  },
+  {
+   "title": "Reflecting on Recurring Failures in IoT Development",
+   "year": 2022,
+   "date": "2022-10-10",
+   "venue": "ASE",
+   "venue_full": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "authors": [
+    {
+     "name": "Dharun Anandayuvaraj",
+     "role": "student"
+    },
+    {
+     "name": "James C. Davis",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "jamesdavis"
+   ],
+   "doi": "10.1145/3551349.3559545",
+   "url": "https://doi.org/10.1145/3551349.3559545",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3551349.3559545",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.7033015"
+   ]
+  },
+  {
+   "title": "Cornucopia : A Framework for Feedback Guided Generation of Binaries",
+   "year": 2022,
+   "date": "2022-10-10",
+   "venue": "ASE",
+   "venue_full": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "authors": [
+    {
+     "name": "Vidush Singhal",
+     "role": "student"
+    },
+    {
+     "name": "Akul Abhilash Pillai"
+    },
+    {
+     "name": "Charitha Saumya",
+     "role": "student"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    },
+    {
+     "name": "Aravind Kumar Machiry"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1145/3551349.3561152",
+   "url": "https://doi.org/10.1145/3551349.3561152",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3551349.3561152"
+  },
+  {
+   "title": "TensileFuzz: facilitating seed input generation in fuzzing via string constraint solving",
+   "year": 2022,
+   "date": "2022-07-18",
+   "venue": "ISSTA",
+   "venue_full": "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)",
+   "authors": [
+    {
+     "name": "Xuwei Liu"
+    },
+    {
+     "name": "Wei You"
+    },
+    {
+     "name": "Zhuo Zhang"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3533767.3534403",
+   "url": "https://doi.org/10.1145/3533767.3534403",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3533767.3534403"
+  },
+  {
+   "title": "DocTer: documentation-guided fuzzing for testing deep learning API functions",
+   "year": 2022,
+   "date": "2022-07-18",
+   "venue": "ISSTA",
+   "venue_full": "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)",
+   "authors": [
+    {
+     "name": "Danning Xie",
+     "role": "student"
+    },
+    {
+     "name": "Yitong Li"
+    },
+    {
+     "name": "Mijung Kim"
+    },
+    {
+     "name": "Hung Viet Pham"
+    },
+    {
+     "name": "Lin Tan"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    },
+    {
+     "name": "Michael W. Godfrey"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3533767.3534220",
+   "url": "https://doi.org/10.1145/3533767.3534220",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3533767.3534220"
+  },
+  {
+   "title": "Exploiting input sanitization for regex denial of service",
+   "year": 2022,
+   "date": "2022-05-21",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Efe Barlas"
+    },
+    {
+     "name": "Xin Du"
+    },
+    {
+     "name": "James C. Davis",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "jamesdavis"
+   ],
+   "doi": "10.1145/3510003.3510047",
+   "url": "https://doi.org/10.1145/3510003.3510047",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3510003.3510047"
+  },
+  {
+   "title": "EAGLE: creating equivalent graphs to test deep learning libraries",
+   "year": 2022,
+   "date": "2022-05-21",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Jiannan Wang"
+    },
+    {
+     "name": "Thibaud Lutellier"
+    },
+    {
+     "name": "Shangshu Qian"
+    },
+    {
+     "name": "Hung Viet Pham"
+    },
+    {
+     "name": "Lin Tan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "lintan"
+   ],
+   "doi": "10.1145/3510003.3510165",
+   "url": "https://doi.org/10.1145/3510003.3510165",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3510003.3510165"
+  },
+  {
+   "title": "DARM: Control-Flow Melding for SIMT Thread Divergence Reduction",
+   "year": 2022,
+   "date": "2022-03-29",
+   "venue": "CGO",
+   "venue_full": "Proceedings of the CGO/Proceedings of the ... CGO",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Charitha Saumya",
+     "role": "student"
+    },
+    {
+     "name": "Kirshanthan Sundararajah",
+     "role": "student"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1109/cgo53902.2022.9741285",
+   "url": "https://doi.org/10.1109/cgo53902.2022.9741285",
+   "arxiv": "https://doi.org/10.48550/arxiv.2107.05681"
+  },
+  {
+   "title": "Oblivious algebraic data types",
+   "year": 2022,
+   "date": "2022-01-12",
+   "venue": "POPL",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Qianchuan Ye",
+     "role": "student"
+    },
+    {
+     "name": "Benjamin Delaware",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "bendelaware"
+   ],
+   "doi": "10.1145/3498713",
+   "url": "https://doi.org/10.1145/3498713",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3498713",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.5553359"
+   ]
+  },
+  {
+   "title": "What If We Don't Pop the Stack? The Return of 2nd-Class Values",
+   "year": 2022,
+   "date": "2022-01-01",
+   "venue": "ECOOP",
+   "venue_full": "DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)",
+   "authors": [
+    {
+     "name": "Anxhelo Xhebraj"
+    },
+    {
+     "name": "Oliver Bračevac",
+     "role": "student"
+    },
+    {
+     "name": "Guannan Wei",
+     "role": "student"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.4230/lipics.ecoop.2022.15",
+   "url": "https://doi.org/10.4230/lipics.ecoop.2022.15",
+   "pdf": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol222-ecoop2022/LIPIcs.ECOOP.2022.15/LIPIcs.ECOOP.2022.15.pdf",
+   "artifacts": [
+    "https://doi.org/10.4230/darts.8.2.26"
+   ]
+  },
+  {
+   "title": "DEVIATE: A Deep Learning Variance Testing Framework",
+   "year": 2021,
+   "date": "2021-11-01",
+   "venue": "ASE",
+   "venue_full": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "authors": [
+    {
+     "name": "Hung Viet Pham"
+    },
+    {
+     "name": "Mijung Kim"
+    },
+    {
+     "name": "Lin Tan",
+     "role": "faculty"
+    },
+    {
+     "name": "Yaoliang Yu"
+    },
+    {
+     "name": "Nachiappan Nagappan"
+    }
+   ],
+   "faculty": [
+    "lintan"
+   ],
+   "doi": "10.1109/ase51524.2021.9678540",
+   "url": "https://doi.org/10.1109/ase51524.2021.9678540"
+  },
+  {
+   "title": "On-stack replacement for program generators and source-to-source compilers",
+   "year": 2021,
+   "date": "2021-10-17",
+   "venue": "GPCE",
+   "venue_full": "ACM SIGPLAN International Conference on Generative Programming: Concepts and Experiences (GPCE)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Grégory M. Essertel"
+    },
+    {
+     "name": "Ruby Y. Tahboub"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3486609.3487207",
+   "url": "https://doi.org/10.1145/3486609.3487207",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3486609.3487207"
+  },
+  {
+   "title": "HACCLE: metaprogramming for secure multi-party computation",
+   "year": 2021,
+   "date": "2021-10-17",
+   "venue": "GPCE",
+   "venue_full": "ACM SIGPLAN International Conference on Generative Programming: Concepts and Experiences (GPCE)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Yuyan Bao"
+    },
+    {
+     "name": "Kirshanthan Sundararajah",
+     "role": "student"
+    },
+    {
+     "name": "Raghav Malik",
+     "role": "student"
+    },
+    {
+     "name": "Qianchuan Ye",
+     "role": "student"
+    },
+    {
+     "name": "Christopher Wagner"
+    },
+    {
+     "name": "Nouraldin Jaber",
+     "role": "student"
+    },
+    {
+     "name": "Fei Wang",
+     "role": "student"
+    },
+    {
+     "name": "Mohammad Hassan Ameri"
+    },
+    {
+     "name": "Donghang Lu"
+    },
+    {
+     "name": "Alexander Seto"
+    },
+    {
+     "name": "Benjamin Delaware",
+     "role": "faculty"
+    },
+    {
+     "name": "Roopsha Samanta",
+     "role": "faculty"
+    },
+    {
+     "name": "Aniket Kate"
+    },
+    {
+     "name": "Christina Garman"
+    },
+    {
+     "name": "Jeremiah Blocki"
+    },
+    {
+     "name": "Pierre-David Létourneau"
+    },
+    {
+     "name": "Benoit J. Meister"
+    },
+    {
+     "name": "Jonathan Springer"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "bendelaware",
+    "milind",
+    "roopsha",
+    "tiark"
+   ],
+   "doi": "10.1145/3486609.3487205",
+   "url": "https://doi.org/10.1145/3486609.3487205",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3486609.3487205"
+  },
+  {
+   "title": "Reachability types: tracking aliasing and separation in higher-order functional programs",
+   "year": 2021,
+   "date": "2021-10-15",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Yuyan Bao"
+    },
+    {
+     "name": "Guannan Wei",
+     "role": "student"
+    },
+    {
+     "name": "Oliver Bračevac",
+     "role": "student"
+    },
+    {
+     "name": "Yuxuan Jiang"
+    },
+    {
+     "name": "Qiyang He"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3485516",
+   "url": "https://doi.org/10.1145/3485516",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3485516"
+  },
+  {
+   "title": "QuickSilver: modeling and parameterized verification for distributed agreement-based systems",
+   "year": 2021,
+   "date": "2021-10-15",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Nouraldin Jaber",
+     "role": "student"
+    },
+    {
+     "name": "Christopher Wagner"
+    },
+    {
+     "name": "Swen Jacobs"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    },
+    {
+     "name": "Roopsha Samanta",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "milind",
+    "roopsha"
+   ],
+   "doi": "10.1145/3485534",
+   "url": "https://doi.org/10.1145/3485534",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3485534",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.5090333"
+   ]
+  },
+  {
+   "title": "Data-driven abductive inference of library specifications",
+   "year": 2021,
+   "date": "2021-10-15",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Zhe Zhou",
+     "role": "student"
+    },
+    {
+     "name": "Robert F. Dickerson"
+    },
+    {
+     "name": "Benjamin Delaware",
+     "role": "faculty"
+    },
+    {
+     "name": "Suresh Jagannathan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "bendelaware",
+    "suresh"
+   ],
+   "doi": "10.1145/3485493",
+   "url": "https://doi.org/10.1145/3485493",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3485493",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.5094189"
+   ]
+  },
+  {
+   "title": "Efficient tree-traversals: reconciling parallelism and dense data representations",
+   "year": 2021,
+   "date": "2021-08-19",
+   "venue": "ICFP",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Chaitanya S. Koparkar"
+    },
+    {
+     "name": "Mike Rainey"
+    },
+    {
+     "name": "Michael Vollmer"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    },
+    {
+     "name": "Ryan Newton"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1145/3473596",
+   "url": "https://doi.org/10.1145/3473596",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3473596",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.4780569"
+   ]
+  },
+  {
+   "title": "LLSC: a parallel symbolic execution compiler for LLVM IR",
+   "year": 2021,
+   "date": "2021-08-18",
+   "venue": "FSE",
+   "venue_full": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "authors": [
+    {
+     "name": "Guannan Wei",
+     "role": "student"
+    },
+    {
+     "name": "Shangyin Tan",
+     "role": "student"
+    },
+    {
+     "name": "Oliver Bračevac",
+     "role": "student"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3468264.3473108",
+   "url": "https://doi.org/10.1145/3468264.3473108",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3468264.3473108"
+  },
+  {
+   "title": "Exposing numerical bugs in deep learning via gradient back-propagation",
+   "year": 2021,
+   "date": "2021-08-18",
+   "venue": "FSE",
+   "venue_full": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "authors": [
+    {
+     "name": "Ming Xia Yan"
+    },
+    {
+     "name": "Junjie Chen"
+    },
+    {
+     "name": "Xiangyu Zhang"
+    },
+    {
+     "name": "Lin Tan",
+     "role": "faculty"
+    },
+    {
+     "name": "Gan Wang"
+    },
+    {
+     "name": "Zan Wang"
+    }
+   ],
+   "faculty": [
+    "lintan"
+   ],
+   "doi": "10.1145/3468264.3468612",
+   "url": "https://doi.org/10.1145/3468264.3468612"
+  },
+  {
+   "title": "A replication of ‘DeepBugs: a learning approach to name-based bug detection’",
+   "year": 2021,
+   "date": "2021-08-18",
+   "venue": "FSE",
+   "venue_full": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "authors": [
+    {
+     "name": "Jordan Winkler"
+    },
+    {
+     "name": "Abhimanyu Agarwal"
+    },
+    {
+     "name": "Caleb Tung"
+    },
+    {
+     "name": "Dario Rios Ugalde"
+    },
+    {
+     "name": "Young–Jin Jung"
+    },
+    {
+     "name": "James C. Davis",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "jamesdavis"
+   ],
+   "doi": "10.1145/3468264.3477221",
+   "url": "https://doi.org/10.1145/3468264.3477221",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3468264.3477221"
+  },
+  {
+   "title": "Vectorized secure evaluation of decision forests",
+   "year": 2021,
+   "date": "2021-06-18",
+   "venue": "PLDI",
+   "venue_full": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Raghav Malik",
+     "role": "student"
+    },
+    {
+     "name": "Vidush Singhal",
+     "role": "student"
+    },
+    {
+     "name": "Benjamin Gottfried"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1145/3453483.3454094",
+   "url": "https://doi.org/10.1145/3453483.3454094",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3453483.3454094",
+   "artifacts": [
+    "https://doi.org/10.1145/3410305"
+   ]
+  },
+  {
+   "title": "Repairing serializability bugs in distributed database programs via automated schema refactoring",
+   "year": 2021,
+   "date": "2021-06-18",
+   "venue": "PLDI",
+   "venue_full": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Kia Rahmani",
+     "role": "student"
+    },
+    {
+     "name": "Kartik Nagar",
+     "role": "student"
+    },
+    {
+     "name": "Benjamin Delaware",
+     "role": "faculty"
+    },
+    {
+     "name": "Suresh Jagannathan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "bendelaware",
+    "suresh"
+   ],
+   "doi": "10.1145/3453483.3454028",
+   "url": "https://doi.org/10.1145/3453483.3454028",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3453483.3454028"
+  },
+  {
+   "title": "PyART: Python API Recommendation in Real-Time",
+   "year": 2021,
+   "date": "2021-05-01",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Xincheng He"
+    },
+    {
+     "name": "Lei Xu"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    },
+    {
+     "name": "Rui Hao"
+    },
+    {
+     "name": "Yang Feng"
+    },
+    {
+     "name": "Baowen Xu"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1109/icse43902.2021.00145",
+   "url": "https://doi.org/10.1109/icse43902.2021.00145",
+   "pdf": "https://arxiv.org/pdf/2102.04706"
+  },
+  {
+   "title": "PMEM-spec: persistent memory speculation (strict persistency can trump relaxed persistency)",
+   "year": 2021,
+   "date": "2021-04-17",
+   "venue": "ASPLOS",
+   "venue_full": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Jungi Jeong"
+    },
+    {
+     "name": "Changhee Jung",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "changhee"
+   ],
+   "doi": "10.1145/3445814.3446698",
+   "url": "https://doi.org/10.1145/3445814.3446698"
+  },
+  {
+   "title": "Reasoning about recursive tree traversals",
+   "year": 2021,
+   "date": "2021-02-17",
+   "venue": "PPoPP",
+   "venue_full": "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Yanjun Wang",
+     "role": "student"
+    },
+    {
+     "name": "Jinwei Liu"
+    },
+    {
+     "name": "Dalin Zhang"
+    },
+    {
+     "name": "Xiaokang Qiu",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiaokang"
+   ],
+   "doi": "10.1145/3437801.3441617",
+   "url": "https://doi.org/10.1145/3437801.3441617",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3437801.3441617"
+  },
+  {
+   "title": "Problems and opportunities in training deep learning software systems: an analysis of variance",
+   "year": 2020,
+   "date": "2020-12-21",
+   "venue": "ASE",
+   "venue_full": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "authors": [
+    {
+     "name": "Hung Viet Pham"
+    },
+    {
+     "name": "Shangshu Qian"
+    },
+    {
+     "name": "Jiannan Wang"
+    },
+    {
+     "name": "Thibaud Lutellier"
+    },
+    {
+     "name": "Jonathan Rosenthal"
+    },
+    {
+     "name": "Lin Tan",
+     "role": "faculty"
+    },
+    {
+     "name": "Yaoliang Yu"
+    },
+    {
+     "name": "Nachiappan Nagappan"
+    }
+   ],
+   "faculty": [
+    "lintan"
+   ],
+   "doi": "10.1145/3324884.3416545",
+   "url": "https://doi.org/10.1145/3324884.3416545"
+  },
+  {
+   "title": "Compiling symbolic execution with staging and algebraic effects",
+   "year": 2020,
+   "date": "2020-11-13",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Guannan Wei",
+     "role": "student"
+    },
+    {
+     "name": "Oliver Bračevac",
+     "role": "student"
+    },
+    {
+     "name": "Shangyin Tan",
+     "role": "student"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3428232",
+   "url": "https://doi.org/10.1145/3428232",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3428232"
+  },
+  {
+   "title": "C2S: translating natural language comments to formal program specifications",
+   "year": 2020,
+   "date": "2020-11-08",
+   "venue": "FSE",
+   "venue_full": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "authors": [
+    {
+     "name": "Juan Zhai"
+    },
+    {
+     "name": "Yu Shi"
+    },
+    {
+     "name": "Minxue Pan"
+    },
+    {
+     "name": "Guian Zhou"
+    },
+    {
+     "name": "Yongxiang Liu"
+    },
+    {
+     "name": "Chunrong Fang"
+    },
+    {
+     "name": "Shiqing Ma"
+    },
+    {
+     "name": "Lin Tan",
+     "role": "faculty"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "lintan",
+    "xiangyu"
+   ],
+   "doi": "10.1145/3368089.3409716",
+   "url": "https://doi.org/10.1145/3368089.3409716"
+  },
+  {
+   "title": "A principled approach to GraphQL query cost analysis",
+   "year": 2020,
+   "date": "2020-11-08",
+   "venue": "FSE",
+   "venue_full": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "authors": [
+    {
+     "name": "Alan Cha"
+    },
+    {
+     "name": "Erik Wittern"
+    },
+    {
+     "name": "Guillaume Baudart"
+    },
+    {
+     "name": "James C. Davis",
+     "role": "faculty"
+    },
+    {
+     "name": "Louis Mandel"
+    },
+    {
+     "name": "Jim Laredo"
+    }
+   ],
+   "faculty": [
+    "jamesdavis"
+   ],
+   "doi": "10.1145/3368089.3409670",
+   "url": "https://doi.org/10.1145/3368089.3409670",
+   "pdf": "https://arxiv.org/pdf/2009.05632",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.3878219"
+   ]
+  },
+  {
+   "title": "CoCoNuT: combining context-aware neural translation models using ensemble for program repair",
+   "year": 2020,
+   "date": "2020-07-18",
+   "venue": "ISSTA",
+   "venue_full": "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)",
+   "authors": [
+    {
+     "name": "Thibaud Lutellier"
+    },
+    {
+     "name": "Hung Viet Pham"
+    },
+    {
+     "name": "Lawrence Pang"
+    },
+    {
+     "name": "Yitong Li"
+    },
+    {
+     "name": "Moshi Wei"
+    },
+    {
+     "name": "Lin Tan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "lintan"
+   ],
+   "doi": "10.1145/3395363.3397369",
+   "url": "https://doi.org/10.1145/3395363.3397369",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3395363.3397369"
+  },
+  {
+   "title": "Semantics, Specification, and Bounded Verification of Concurrent Libraries in Replicated Systems",
+   "year": 2020,
+   "date": "2020-07-14",
+   "venue": "CAV",
+   "venue_full": "Lecture notes in computer science",
+   "authors": [
+    {
+     "name": "Kartik Nagar",
+     "role": "student"
+    },
+    {
+     "name": "Prasita Mukherjee",
+     "role": "student"
+    },
+    {
+     "name": "Suresh Jagannathan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "suresh"
+   ],
+   "doi": "10.1007/978-3-030-53288-8_13",
+   "url": "https://doi.org/10.1007/978-3-030-53288-8_13",
+   "pdf": "https://link.springer.com/content/pdf/10.1007%2F978-3-030-53288-8_13.pdf"
+  },
+  {
+   "title": "Parameterized Verification of Systems with Global Synchronization and Guards",
+   "year": 2020,
+   "date": "2020-07-14",
+   "venue": "CAV",
+   "venue_full": "Lecture notes in computer science",
+   "authors": [
+    {
+     "name": "Nouraldin Jaber",
+     "role": "student"
+    },
+    {
+     "name": "Swen Jacobs"
+    },
+    {
+     "name": "Christopher Wagner"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    },
+    {
+     "name": "Roopsha Samanta",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "milind",
+    "roopsha"
+   ],
+   "doi": "10.1007/978-3-030-53288-8_15",
+   "url": "https://doi.org/10.1007/978-3-030-53288-8_15",
+   "pdf": "https://link.springer.com/content/pdf/10.1007%2F978-3-030-53288-8_15.pdf"
+  },
+  {
+   "title": "TRADER: trace divergence analysis and embedding regulation for debugging recurrent neural networks",
+   "year": 2020,
+   "date": "2020-06-27",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Guanhong Tao"
+    },
+    {
+     "name": "Shiqing Ma"
+    },
+    {
+     "name": "Yingqi Liu"
+    },
+    {
+     "name": "Qiuling Xu"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3377811.3380423",
+   "url": "https://doi.org/10.1145/3377811.3380423",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3377811.3380423"
+  },
+  {
+   "title": "Impact analysis of cross-project bugs on software ecosystems",
+   "year": 2020,
+   "date": "2020-06-27",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Wanwangying Ma"
+    },
+    {
+     "name": "Lin Chen"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    },
+    {
+     "name": "Yang Feng"
+    },
+    {
+     "name": "Zhaogui Xu"
+    },
+    {
+     "name": "Zhifei Chen"
+    },
+    {
+     "name": "Yuming Zhou"
+    },
+    {
+     "name": "Baowen Xu"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3377811.3380442",
+   "url": "https://doi.org/10.1145/3377811.3380442",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3377811.3380442"
+  },
+  {
+   "title": "Finding client-side business flow tampering vulnerabilities",
+   "year": 2020,
+   "date": "2020-06-27",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "I Luk Kim"
+    },
+    {
+     "name": "Yunhui Zheng"
+    },
+    {
+     "name": "Hogun Park"
+    },
+    {
+     "name": "Weihang Wang"
+    },
+    {
+     "name": "Wei You"
+    },
+    {
+     "name": "Yousra Aafer"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3377811.3380355",
+   "url": "https://doi.org/10.1145/3377811.3380355"
+  },
+  {
+   "title": "CPC: automatically classifying and propagating natural language comments via program analysis",
+   "year": 2020,
+   "date": "2020-06-27",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Juan Zhai"
+    },
+    {
+     "name": "Xiangzhe Xu"
+    },
+    {
+     "name": "Yu Shi"
+    },
+    {
+     "name": "Guanhong Tao"
+    },
+    {
+     "name": "Minxue Pan"
+    },
+    {
+     "name": "Shiqing Ma"
+    },
+    {
+     "name": "Lei Xu"
+    },
+    {
+     "name": "Weifeng Zhang"
+    },
+    {
+     "name": "Lin Tan",
+     "role": "faculty"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "lintan",
+    "xiangyu"
+   ],
+   "doi": "10.1145/3377811.3380427",
+   "url": "https://doi.org/10.1145/3377811.3380427"
+  },
+  {
+   "title": "Reconciling enumerative and deductive program synthesis",
+   "year": 2020,
+   "date": "2020-06-11",
+   "venue": "PLDI",
+   "venue_full": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Kangjing Huang",
+     "role": "student"
+    },
+    {
+     "name": "Xiaokang Qiu",
+     "role": "faculty"
+    },
+    {
+     "name": "Peiyuan Shen"
+    },
+    {
+     "name": "Yanjun Wang",
+     "role": "student"
+    }
+   ],
+   "faculty": [
+    "xiaokang"
+   ],
+   "doi": "10.1145/3385412.3386027",
+   "url": "https://doi.org/10.1145/3385412.3386027",
+   "artifacts": [
+    "https://doi.org/10.1145/zenodo.3753963"
+   ]
+  },
+  {
+   "title": "Compiler-directed soft error resilience for lightweight GPU register file protection",
+   "year": 2020,
+   "date": "2020-06-11",
+   "venue": "PLDI",
+   "venue_full": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Hongjune Kim"
+    },
+    {
+     "name": "Jianping Zeng"
+    },
+    {
+     "name": "Qingrui Liu"
+    },
+    {
+     "name": "Mohammad Abdel-Majeed"
+    },
+    {
+     "name": "Jaejin Lee"
+    },
+    {
+     "name": "Changhee Jung",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "changhee"
+   ],
+   "doi": "10.1145/3385412.3386033",
+   "url": "https://doi.org/10.1145/3385412.3386033"
+  },
+  {
+   "title": "Augmented example-based synthesis using relational perturbation properties",
+   "year": 2019,
+   "date": "2019-12-20",
+   "venue": "POPL",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Shengwei An",
+     "role": "student"
+    },
+    {
+     "name": "Rishabh Singh"
+    },
+    {
+     "name": "Saša Misailovíc"
+    },
+    {
+     "name": "Roopsha Samanta",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "roopsha"
+   ],
+   "doi": "10.1145/3371124",
+   "url": "https://doi.org/10.1145/3371124",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3371124"
+  },
+  {
+   "title": "Lightweight Functional Logic Meta-Programming",
+   "year": 2019,
+   "date": "2019-11-18",
+   "venue": "APLAS",
+   "venue_full": "Lecture notes in computer science",
+   "authors": [
+    {
+     "name": "Nada Amin"
+    },
+    {
+     "name": "William E. Byrd"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1007/978-3-030-34175-6_12",
+   "url": "https://doi.org/10.1007/978-3-030-34175-6_12"
+  },
+  {
+   "title": "A stage-polymorphic IR for compiling MATLAB-style dynamic tensor expressions",
+   "year": 2019,
+   "date": "2019-10-21",
+   "venue": "GPCE",
+   "venue_full": "ACM SIGPLAN International Conference on Generative Programming: Concepts and Experiences (GPCE)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Alen Stojanov"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    },
+    {
+     "name": "Markus Püschel"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3357765.3359514",
+   "url": "https://doi.org/10.1145/3357765.3359514"
+  },
+  {
+   "title": "Staged abstract interpreters: fast and modular whole-program analysis via meta-programming",
+   "year": 2019,
+   "date": "2019-10-10",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Guannan Wei",
+     "role": "student"
+    },
+    {
+     "name": "Yuxuan Chen"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3360552",
+   "url": "https://doi.org/10.1145/3360552",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3360552"
+  },
+  {
+   "title": "Program synthesis with algebraic library specifications",
+   "year": 2019,
+   "date": "2019-10-10",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Benjamin Mariano"
+    },
+    {
+     "name": "Josh Reese"
+    },
+    {
+     "name": "Siyuan Xu"
+    },
+    {
+     "name": "ThanhVu H. Nguyen"
+    },
+    {
+     "name": "Xiaokang Qiu",
+     "role": "faculty"
+    },
+    {
+     "name": "Jeffrey S. Foster"
+    },
+    {
+     "name": "Armando Solar-Lezama"
+    }
+   ],
+   "faculty": [
+    "xiaokang"
+   ],
+   "doi": "10.1145/3360558",
+   "url": "https://doi.org/10.1145/3360558",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3360558",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.3378066"
+   ]
+  },
+  {
+   "title": "Precise reasoning with structured time, structured heaps, and collective operations",
+   "year": 2019,
+   "date": "2019-10-10",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Grégory M. Essertel"
+    },
+    {
+     "name": "Guannan Wei",
+     "role": "student"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3360583",
+   "url": "https://doi.org/10.1145/3360583",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3360583"
+  },
+  {
+   "title": "Mergeable replicated data types",
+   "year": 2019,
+   "date": "2019-10-10",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Gowtham Kaki",
+     "role": "student"
+    },
+    {
+     "name": "Swarn Priya"
+    },
+    {
+     "name": "KC Sivaramakrishnan"
+    },
+    {
+     "name": "Suresh Jagannathan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "suresh"
+   ],
+   "doi": "10.1145/3360580",
+   "url": "https://doi.org/10.1145/3360580",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3360580"
+  },
+  {
+   "title": "CLOTHO: directed test generation for weakly consistent database systems",
+   "year": 2019,
+   "date": "2019-10-10",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Kia Rahmani",
+     "role": "student"
+    },
+    {
+     "name": "Kartik Nagar",
+     "role": "student"
+    },
+    {
+     "name": "Benjamin Delaware",
+     "role": "faculty"
+    },
+    {
+     "name": "Suresh Jagannathan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "bendelaware",
+    "suresh"
+   ],
+   "doi": "10.1145/3360543",
+   "url": "https://doi.org/10.1145/3360543",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3360543"
+  },
+  {
+   "title": "BDA: practical dependence analysis for binary executables by unbiased whole-program path sampling and per-path abstract interpretation",
+   "year": 2019,
+   "date": "2019-10-10",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Zhuo Zhang"
+    },
+    {
+     "name": "Wei You"
+    },
+    {
+     "name": "Guanhong Tao"
+    },
+    {
+     "name": "Guannan Wei",
+     "role": "student"
+    },
+    {
+     "name": "Yonghwi Kwon"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3360563",
+   "url": "https://doi.org/10.1145/3360563",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3360563"
+  },
+  {
+   "title": "Direct Manipulation for Imperative Programs",
+   "year": 2019,
+   "date": "2019-10-02",
+   "venue": "SAS",
+   "venue_full": "Lecture notes in computer science",
+   "authors": [
+    {
+     "name": "Qinheping Hu"
+    },
+    {
+     "name": "Roopsha Samanta",
+     "role": "faculty"
+    },
+    {
+     "name": "Rishabh Singh"
+    },
+    {
+     "name": "Loris D’Antoni"
+    }
+   ],
+   "faculty": [
+    "roopsha"
+   ],
+   "doi": "10.1007/978-3-030-32304-2_17",
+   "url": "https://doi.org/10.1007/978-3-030-32304-2_17"
+  },
+  {
+   "title": "Narcissus: correct-by-construction derivation of decoders and encoders from binary formats",
+   "year": 2019,
+   "date": "2019-07-26",
+   "venue": "ICFP",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Benjamin Delaware",
+     "role": "faculty"
+    },
+    {
+     "name": "Sorawit Suriyakarn"
+    },
+    {
+     "name": "Clément Pit-Claudel"
+    },
+    {
+     "name": "Qianchuan Ye",
+     "role": "student"
+    },
+    {
+     "name": "Adam J. Chlipala"
+    }
+   ],
+   "faculty": [
+    "bendelaware"
+   ],
+   "doi": "10.1145/3341686",
+   "url": "https://doi.org/10.1145/3341686",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3341686"
+  },
+  {
+   "title": "Demystifying differentiable programming: shift/reset the penultimate backpropagator",
+   "year": 2019,
+   "date": "2019-07-26",
+   "venue": "ICFP",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Fei Wang",
+     "role": "student"
+    },
+    {
+     "name": "Daniel Zheng"
+    },
+    {
+     "name": "James Decker",
+     "role": "student"
+    },
+    {
+     "name": "Xilun Wu",
+     "role": "student"
+    },
+    {
+     "name": "Grégory M. Essertel"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3341700",
+   "url": "https://doi.org/10.1145/3341700",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3341700"
+  },
+  {
+   "title": "Compiling with continuations, or without? whatever.",
+   "year": 2019,
+   "date": "2019-07-26",
+   "venue": "ICFP",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Youyou Cong"
+    },
+    {
+     "name": "Leo Osvald",
+     "role": "student"
+    },
+    {
+     "name": "Grégory M. Essertel"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3341643",
+   "url": "https://doi.org/10.1145/3341643",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3341643"
+  },
+  {
+   "title": "Automated Parameterized Verification of CRDTs",
+   "year": 2019,
+   "date": "2019-07-12",
+   "venue": "CAV",
+   "venue_full": "Lecture notes in computer science",
+   "authors": [
+    {
+     "name": "Kartik Nagar",
+     "role": "student"
+    },
+    {
+     "name": "Suresh Jagannathan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "suresh"
+   ],
+   "doi": "10.1007/978-3-030-25543-5_26",
+   "url": "https://doi.org/10.1007/978-3-030-25543-5_26",
+   "pdf": "https://link.springer.com/content/pdf/10.1007%2F978-3-030-25543-5_26.pdf"
+  },
+  {
+   "title": "Sound, fine-grained traversal fusion for heterogeneous trees",
+   "year": 2019,
+   "date": "2019-06-08",
+   "venue": "PLDI",
+   "venue_full": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Laith Sakka",
+     "role": "student"
+    },
+    {
+     "name": "Kirshanthan Sundararajah",
+     "role": "student"
+    },
+    {
+     "name": "Ryan Newton"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1145/3314221.3314626",
+   "url": "https://doi.org/10.1145/3314221.3314626",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3314221.3314626",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.2648659"
+   ]
+  },
+  {
+   "title": "SemCluster: clustering of imperative programming assignments based on quantitative semantic features",
+   "year": 2019,
+   "date": "2019-06-08",
+   "venue": "PLDI",
+   "venue_full": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "David Mitchel Perry"
+    },
+    {
+     "name": "Dohyeong Kim"
+    },
+    {
+     "name": "Roopsha Samanta",
+     "role": "faculty"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "roopsha",
+    "xiangyu"
+   ],
+   "doi": "10.1145/3314221.3314629",
+   "url": "https://doi.org/10.1145/3314221.3314629",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3314221.3314629"
+  },
+  {
+   "title": "Programming support for autonomizing software",
+   "year": 2019,
+   "date": "2019-06-08",
+   "venue": "PLDI",
+   "venue_full": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Wen‐Chuan Lee"
+    },
+    {
+     "name": "Peng Liu"
+    },
+    {
+     "name": "Yingqi Liu"
+    },
+    {
+     "name": "Shiqing Ma"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3314221.3314593",
+   "url": "https://doi.org/10.1145/3314221.3314593"
+  },
+  {
+   "title": "LoCal: a language for programs operating on serialized data",
+   "year": 2019,
+   "date": "2019-06-08",
+   "venue": "PLDI",
+   "venue_full": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Michael Vollmer"
+    },
+    {
+     "name": "Chaitanya S. Koparkar"
+    },
+    {
+     "name": "Mike Rainey"
+    },
+    {
+     "name": "Laith Sakka",
+     "role": "student"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    },
+    {
+     "name": "Ryan Newton"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1145/3314221.3314631",
+   "url": "https://doi.org/10.1145/3314221.3314631",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3314221.3314631"
+  },
+  {
+   "title": "Composable, sound transformations of nested recursion and loops",
+   "year": 2019,
+   "date": "2019-06-08",
+   "venue": "PLDI",
+   "venue_full": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Kirshanthan Sundararajah",
+     "role": "student"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1145/3314221.3314592",
+   "url": "https://doi.org/10.1145/3314221.3314592",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3314221.3314592"
+  },
+  {
+   "title": "An inductive synthesis framework for verifiable reinforcement learning",
+   "year": 2019,
+   "date": "2019-06-08",
+   "venue": "PLDI",
+   "venue_full": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "He Zhu"
+    },
+    {
+     "name": "Zikang Xiong"
+    },
+    {
+     "name": "Stephen Magill"
+    },
+    {
+     "name": "Suresh Jagannathan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "suresh"
+   ],
+   "doi": "10.1145/3314221.3314638",
+   "url": "https://doi.org/10.1145/3314221.3314638",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3314221.3314638"
+  },
+  {
+   "title": "A SQL to C compiler in 500 lines of code",
+   "year": 2019,
+   "date": "2019-06-03",
+   "venue": "JFP",
+   "venue_full": "Journal of Functional Programming",
+   "authors": [
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    },
+    {
+     "name": "Nada Amin"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1017/s0956796819000054",
+   "url": "https://doi.org/10.1017/s0956796819000054",
+   "pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C38B40C78B6A9C55232D4A850587FC64/S0956796819000054a.pdf/div-class-title-a-sql-to-c-compiler-in-500-lines-of-code-div.pdf"
+  },
+  {
+   "title": "SLF: Fuzzing without Valid Seed Inputs",
+   "year": 2019,
+   "date": "2019-05-01",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Wei You"
+    },
+    {
+     "name": "Xuwei Liu"
+    },
+    {
+     "name": "Shiqing Ma"
+    },
+    {
+     "name": "David Mitchel Perry"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    },
+    {
+     "name": "Bin Liang"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1109/icse.2019.00080",
+   "url": "https://doi.org/10.1109/icse.2019.00080"
+  },
+  {
+   "title": "Probabilistic Disassembly",
+   "year": 2019,
+   "date": "2019-05-01",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Kenneth Miller"
+    },
+    {
+     "name": "Yonghwi Kwon"
+    },
+    {
+     "name": "Yi Sun"
+    },
+    {
+     "name": "Zhuo Zhang"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    },
+    {
+     "name": "Zhiqiang Lin"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1109/icse.2019.00121",
+   "url": "https://doi.org/10.1109/icse.2019.00121"
+  },
+  {
+   "title": "CRADLE: Cross-Backend Validation to Detect and Localize Bugs in Deep Learning Libraries",
+   "year": 2019,
+   "date": "2019-05-01",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Hung Viet Pham"
+    },
+    {
+     "name": "Thibaud Lutellier"
+    },
+    {
+     "name": "Weizhen Qi"
+    },
+    {
+     "name": "Lin Tan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "lintan"
+   ],
+   "doi": "10.1109/icse.2019.00107",
+   "url": "https://doi.org/10.1109/icse.2019.00107"
+  },
+  {
+   "title": "White-Box Program Tuning",
+   "year": 2019,
+   "date": "2019-02-01",
+   "venue": "CGO",
+   "venue_full": "Proceedings of the CGO/Proceedings of the ... CGO",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Wen‐Chuan Lee"
+    },
+    {
+     "name": "Yingqi Liu"
+    },
+    {
+     "name": "Peng Liu"
+    },
+    {
+     "name": "Shiqing Ma"
+    },
+    {
+     "name": "Hongjun Choi"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    },
+    {
+     "name": "Rajiv Gupta"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1109/cgo.2019.8661177",
+   "url": "https://doi.org/10.1109/cgo.2019.8661177"
+  },
+  {
+   "title": "A verified protocol buffer compiler",
+   "year": 2019,
+   "date": "2019-01-14",
+   "venue": "CPP",
+   "venue_full": "ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Qianchuan Ye",
+     "role": "student"
+    },
+    {
+     "name": "Benjamin Delaware",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "bendelaware"
+   ],
+   "doi": "10.1145/3293880.3294105",
+   "url": "https://doi.org/10.1145/3293880.3294105"
+  },
+  {
+   "title": "Phys: probabilistic physical unit assignment and inconsistency detection",
+   "year": 2018,
+   "date": "2018-10-26",
+   "venue": "FSE",
+   "venue_full": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "authors": [
+    {
+     "name": "Sayali Kate"
+    },
+    {
+     "name": "John‐Paul Ore"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    },
+    {
+     "name": "Sebastian G. Elbaum"
+    },
+    {
+     "name": "Zhaogui Xu"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3236024.3236035",
+   "url": "https://doi.org/10.1145/3236024.3236035",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3236024.3236035",
+   "artifacts": [
+    "https://doi.org/10.5281/zenodo.1310128"
+   ]
+  },
+  {
+   "title": "Safe replication through bounded concurrency verification",
+   "year": 2018,
+   "date": "2018-10-24",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Gowtham Kaki",
+     "role": "student"
+    },
+    {
+     "name": "Kapil Earanky"
+    },
+    {
+     "name": "KC Sivaramakrishnan"
+    },
+    {
+     "name": "Suresh Jagannathan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "suresh"
+   ],
+   "doi": "10.1145/3276534",
+   "url": "https://doi.org/10.1145/3276534",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3276534"
+  },
+  {
+   "title": "Refunctionalization of abstract abstract machines: bridging the gap between abstract abstract machines and abstract definitional interpreters (functional pearl)",
+   "year": 2018,
+   "date": "2018-07-30",
+   "venue": "ICFP",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Guannan Wei",
+     "role": "student"
+    },
+    {
+     "name": "James Decker",
+     "role": "student"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3236800",
+   "url": "https://doi.org/10.1145/3236800",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3236800"
+  },
+  {
+   "title": "A data-driven CHC solver",
+   "year": 2018,
+   "date": "2018-06-11",
+   "venue": "PLDI",
+   "venue_full": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "He Zhu"
+    },
+    {
+     "name": "Stephen Magill"
+    },
+    {
+     "name": "Suresh Jagannathan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "suresh"
+   ],
+   "doi": "10.1145/3192366.3192416",
+   "url": "https://doi.org/10.1145/3192366.3192416"
+  },
+  {
+   "title": "Debugging with intelligence via probabilistic inference",
+   "year": 2018,
+   "date": "2018-05-27",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Zhaogui Xu"
+    },
+    {
+     "name": "Shiqing Ma"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    },
+    {
+     "name": "Shuofei Zhu"
+    },
+    {
+     "name": "Baowen Xu"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3180155.3180237",
+   "url": "https://doi.org/10.1145/3180155.3180237"
+  },
+  {
+   "title": "SIMD intrinsics on managed language runtimes",
+   "year": 2018,
+   "date": "2018-02-24",
+   "venue": "CGO",
+   "venue_full": "Proceedings of the CGO/Proceedings of the ... CGO",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Alen Stojanov"
+    },
+    {
+     "name": "Ivaylo Toskov"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    },
+    {
+     "name": "Markus Püschel"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3168810",
+   "url": "https://doi.org/10.1145/3168810"
+  },
+  {
+   "title": "Collapsing towers of interpreters",
+   "year": 2017,
+   "date": "2017-12-27",
+   "venue": "POPL",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Nada Amin"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3158140",
+   "url": "https://doi.org/10.1145/3158140",
+   "pdf": "https://dl.acm.org/ft_gateway.cfm?id=3158140&type=pdf"
+  },
+  {
+   "title": "Alone together: compositional reasoning and inference for weak isolation",
+   "year": 2017,
+   "date": "2017-12-27",
+   "venue": "POPL",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Gowtham Kaki",
+     "role": "student"
+    },
+    {
+     "name": "Kartik Nagar",
+     "role": "student"
+    },
+    {
+     "name": "Mahsa Najafzadeh"
+    },
+    {
+     "name": "Suresh Jagannathan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "suresh"
+   ],
+   "doi": "10.1145/3158115",
+   "url": "https://doi.org/10.1145/3158115",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3158115?download=true"
+  },
+  {
+   "title": "Staging for generic programming in space and time",
+   "year": 2017,
+   "date": "2017-10-23",
+   "venue": "GPCE",
+   "venue_full": "ACM SIGPLAN International Conference on Generative Programming: Concepts and Experiences (GPCE)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Georg Ofenbeck"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    },
+    {
+     "name": "Markus Püschel"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3136040.3136060",
+   "url": "https://doi.org/10.1145/3136040.3136060"
+  },
+  {
+   "title": "TreeFuser: a framework for analyzing and fusing general recursive tree traversals",
+   "year": 2017,
+   "date": "2017-10-12",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Laith Sakka",
+     "role": "student"
+    },
+    {
+     "name": "Kirshanthan Sundararajah",
+     "role": "student"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1145/3133900",
+   "url": "https://doi.org/10.1145/3133900",
+   "pdf": "https://dl.acm.org/ft_gateway.cfm?id=3133900&type=pdf"
+  },
+  {
+   "title": "Natural synthesis of provably-correct data-structure manipulations",
+   "year": 2017,
+   "date": "2017-10-12",
+   "venue": "OOPSLA",
+   "venue_full": "Proceedings of the ACM on Programming Languages",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Xiaokang Qiu",
+     "role": "faculty"
+    },
+    {
+     "name": "Armando Solar-Lezama"
+    }
+   ],
+   "faculty": [
+    "xiaokang"
+   ],
+   "doi": "10.1145/3133889",
+   "url": "https://doi.org/10.1145/3133889",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3133889"
+  },
+  {
+   "title": "PAD: Programming third-party web advertisement censorship",
+   "year": 2017,
+   "date": "2017-10-01",
+   "venue": "ASE",
+   "venue_full": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+   "authors": [
+    {
+     "name": "Weihang Wang"
+    },
+    {
+     "name": "Yonghwi Kwon"
+    },
+    {
+     "name": "Yunhui Zheng"
+    },
+    {
+     "name": "Yousra Aafer"
+    },
+    {
+     "name": "I-Luk Kim"
+    },
+    {
+     "name": "Wen‐Chuan Lee"
+    },
+    {
+     "name": "Yingqi Liu"
+    },
+    {
+     "name": "Weijie Meng"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    },
+    {
+     "name": "Patrick Th. Eugster"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1109/ase.2017.8115637",
+   "url": "https://doi.org/10.1109/ase.2017.8115637"
+  },
+  {
+   "title": "CPR: cross platform binary code reuse via platform independent trace program",
+   "year": 2017,
+   "date": "2017-07-10",
+   "venue": "ISSTA",
+   "venue_full": "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)",
+   "authors": [
+    {
+     "name": "Yonghwi Kwon"
+    },
+    {
+     "name": "Weihang Wang"
+    },
+    {
+     "name": "Yunhui Zheng"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    },
+    {
+     "name": "Dongyan Xu"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3092703.3092707",
+   "url": "https://doi.org/10.1145/3092703.3092707"
+  },
+  {
+   "title": "Accelerating array constraints in symbolic execution",
+   "year": 2017,
+   "date": "2017-07-10",
+   "venue": "ISSTA",
+   "venue_full": "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)",
+   "authors": [
+    {
+     "name": "David Mitchel Perry"
+    },
+    {
+     "name": "Andrea Mattavelli"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    },
+    {
+     "name": "Cristian Cadar"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3092703.3092728",
+   "url": "https://doi.org/10.1145/3092703.3092728"
+  },
+  {
+   "title": "How Do Developers Fix Cross-Project Correlated Bugs? A Case Study on the GitHub Scientific Python Ecosystem",
+   "year": 2017,
+   "date": "2017-05-01",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Wanwangying Ma"
+    },
+    {
+     "name": "Lin Chen"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    },
+    {
+     "name": "Yuming Zhou"
+    },
+    {
+     "name": "Baowen Xu"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1109/icse.2017.42",
+   "url": "https://doi.org/10.1109/icse.2017.42"
+  },
+  {
+   "title": "ReRanz: A Light-Weight Virtual Machine to Mitigate Memory Disclosure Attacks",
+   "year": 2017,
+   "date": "2017-04-08",
+   "venue": "VEE",
+   "venue_full": "ACM SIGPLAN/SIGOPS International Conference on Virtual Execution Environments (VEE)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Zhe Wang"
+    },
+    {
+     "name": "Chenggang Wu"
+    },
+    {
+     "name": "Jianjun Li"
+    },
+    {
+     "name": "Yuanming Lai"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    },
+    {
+     "name": "Wei‐Chung Hsu"
+    },
+    {
+     "name": "Yueqiang Cheng"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/3050748.3050752",
+   "url": "https://doi.org/10.1145/3050748.3050752"
+  },
+  {
+   "title": "One Process to Reap Them All: Garbage Collection as-a-Service",
+   "year": 2017,
+   "date": "2017-04-08",
+   "venue": "VEE",
+   "venue_full": "ACM SIGPLAN/SIGOPS International Conference on Virtual Execution Environments (VEE)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Ahmed Hussein"
+    },
+    {
+     "name": "Mathias Payer",
+     "role": "faculty"
+    },
+    {
+     "name": "Antony L. Hosking"
+    },
+    {
+     "name": "Chris Vick"
+    }
+   ],
+   "faculty": [
+    "mathias"
+   ],
+   "doi": "10.1145/3050748.3050754",
+   "url": "https://doi.org/10.1145/3050748.3050754",
+   "pdf": "https://dl.acm.org/ft_gateway.cfm?id=3050754&type=pdf"
+  },
+  {
+   "title": "Locality Transformations for Nested Recursive Iteration Spaces",
+   "year": 2017,
+   "date": "2017-04-04",
+   "venue": "ASPLOS",
+   "venue_full": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Kirshanthan Sundararajah",
+     "role": "student"
+    },
+    {
+     "name": "Laith Sakka",
+     "role": "student"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1145/3037697.3037720",
+   "url": "https://doi.org/10.1145/3037697.3037720"
+  },
+  {
+   "title": "Synthesis of Recursive ADT Transformations from Reusable Templates",
+   "year": 2017,
+   "date": "2017-03-31",
+   "venue": "TACAS",
+   "venue_full": "Lecture notes in computer science",
+   "authors": [
+    {
+     "name": "Jeevana Priya Inala"
+    },
+    {
+     "name": "Nadia Polikarpova"
+    },
+    {
+     "name": "Xiaokang Qiu",
+     "role": "faculty"
+    },
+    {
+     "name": "Benjamin S. Lerner"
+    },
+    {
+     "name": "Armando Solar-Lezama"
+    }
+   ],
+   "faculty": [
+    "xiaokang"
+   ],
+   "doi": "10.1007/978-3-662-54577-5_14",
+   "url": "https://doi.org/10.1007/978-3-662-54577-5_14"
+  },
+  {
+   "title": "Legato: End-to-end bounded region serializability using commodity hardware transactional memory",
+   "year": 2017,
+   "date": "2017-02-01",
+   "venue": "CGO",
+   "venue_full": "Proceedings of the CGO/Proceedings of the ... CGO",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Aritra Sengupta"
+    },
+    {
+     "name": "Man Cao"
+    },
+    {
+     "name": "Michael D. Bond"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1109/cgo.2017.7863724",
+   "url": "https://doi.org/10.1109/cgo.2017.7863724"
+  },
+  {
+   "title": "Processor-Oblivious Record and Replay",
+   "year": 2017,
+   "date": "2017-01-26",
+   "venue": "PPoPP",
+   "venue_full": "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Robert Utterback"
+    },
+    {
+     "name": "Kunal Agrawal"
+    },
+    {
+     "name": "I-Ting Angelina Lee"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1145/3018743.3018764",
+   "url": "https://doi.org/10.1145/3018743.3018764",
+   "pdf": "https://dl.acm.org/ft_gateway.cfm?id=3018764&type=pdf"
+  },
+  {
+   "title": "Model-based Iterative CT Image Reconstruction on GPUs",
+   "year": 2017,
+   "date": "2017-01-26",
+   "venue": "PPoPP",
+   "venue_full": "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Amit Sabne"
+    },
+    {
+     "name": "Xiao Wang"
+    },
+    {
+     "name": "Sherman J. Kisner"
+    },
+    {
+     "name": "Charles Addison Bouman"
+    },
+    {
+     "name": "Anand Raghunathan"
+    },
+    {
+     "name": "Samuel Pratt Midkiff",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "midkiff"
+   ],
+   "doi": "10.1145/3018743.3018765",
+   "url": "https://doi.org/10.1145/3018743.3018765"
+  },
+  {
+   "title": "Exploiting Vector and Multicore Parallelism for Recursive, Data- and Task-Parallel Programs",
+   "year": 2017,
+   "date": "2017-01-26",
+   "venue": "PPoPP",
+   "venue_full": "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Bin Ren"
+    },
+    {
+     "name": "Sriram Krishnamoorthy"
+    },
+    {
+     "name": "Kunal Agrawal"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1145/3018743.3018763",
+   "url": "https://doi.org/10.1145/3018743.3018763",
+   "pdf": "https://dl.acm.org/ft_gateway.cfm?id=3018763&type=pdf"
+  },
+  {
+   "title": "Type soundness proofs with definitional interpreters",
+   "year": 2017,
+   "date": "2017-01-01",
+   "venue": "POPL",
+   "venue_full": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Nada Amin"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3009837.3009866",
+   "url": "https://doi.org/10.1145/3009837.3009866",
+   "pdf": "https://dl.acm.org/ft_gateway.cfm?id=3009866&type=pdf"
+  },
+  {
+   "title": "Towards Strong Normalization for Dependent Object Types (DOT)",
+   "year": 2017,
+   "date": "2017-01-01",
+   "venue": "ECOOP",
+   "venue_full": "DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)",
+   "authors": [
+    {
+     "name": "Fei Wang",
+     "role": "student"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.4230/lipics.ecoop.2017.27",
+   "url": "https://doi.org/10.4230/lipics.ecoop.2017.27",
+   "pdf": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol074-ecoop2017/LIPIcs.ECOOP.2017.27/LIPIcs.ECOOP.2017.27.pdf",
+   "artifacts": [
+    "https://doi.org/10.4230/darts.3.2.5"
+   ]
+  },
+  {
+   "title": "LMS-Verify: abstraction without regret for verified systems programming",
+   "year": 2017,
+   "date": "2017-01-01",
+   "venue": "POPL",
+   "venue_full": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (POPL)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Nada Amin"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/3009837.3009867",
+   "url": "https://doi.org/10.1145/3009837.3009867",
+   "pdf": "https://infoscience.epfl.ch/bitstreams/78a7a6d2-09a1-4004-b2fa-012db348e565/download"
+  },
+  {
+   "title": "Compiling Tree Transforms to Operate on Packed Representations",
+   "year": 2017,
+   "date": "2017-01-01",
+   "venue": "ECOOP",
+   "venue_full": "DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)",
+   "authors": [
+    {
+     "name": "Michael Vollmer"
+    },
+    {
+     "name": "Sarah Spall"
+    },
+    {
+     "name": "Buddhika Chamith"
+    },
+    {
+     "name": "Laith Sakka",
+     "role": "student"
+    },
+    {
+     "name": "Chaitanya S. Koparkar"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    },
+    {
+     "name": "Sam Tobin-Hochstadt"
+    },
+    {
+     "name": "Ryan Newton"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.4230/lipics.ecoop.2017.26",
+   "url": "https://doi.org/10.4230/lipics.ecoop.2017.26",
+   "pdf": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol074-ecoop2017/LIPIcs.ECOOP.2017.26/LIPIcs.ECOOP.2017.26.pdf"
+  },
+  {
+   "title": "WebRanz: web page randomization for better advertisement delivery and web-bot prevention",
+   "year": 2016,
+   "date": "2016-11-01",
+   "venue": "FSE",
+   "venue_full": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "authors": [
+    {
+     "name": "Weihang Wang"
+    },
+    {
+     "name": "Yunhui Zheng"
+    },
+    {
+     "name": "Xinyu Xing"
+    },
+    {
+     "name": "Yonghwi Kwon"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    },
+    {
+     "name": "Patrick Th. Eugster"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/2950290.2950352",
+   "url": "https://doi.org/10.1145/2950290.2950352",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/2950290.2950352?download=true"
+  },
+  {
+   "title": "Python probabilistic type inference with natural language support",
+   "year": 2016,
+   "date": "2016-11-01",
+   "venue": "FSE",
+   "venue_full": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "authors": [
+    {
+     "name": "Zhaogui Xu"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    },
+    {
+     "name": "Lin Chen"
+    },
+    {
+     "name": "Kexin Pei"
+    },
+    {
+     "name": "Baowen Xu"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/2950290.2950343",
+   "url": "https://doi.org/10.1145/2950290.2950343",
+   "pdf": "https://dl.acm.org/ft_gateway.cfm?id=2950343&type=pdf"
+  },
+  {
+   "title": "Python predictive analysis for bug detection",
+   "year": 2016,
+   "date": "2016-11-01",
+   "venue": "FSE",
+   "venue_full": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "authors": [
+    {
+     "name": "Zhaogui Xu"
+    },
+    {
+     "name": "Peng Liu"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    },
+    {
+     "name": "Baowen Xu"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/2950290.2950357",
+   "url": "https://doi.org/10.1145/2950290.2950357",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/2950290.2950357"
+  },
+  {
+   "title": "PerfGuard: binary-centric application performance monitoring in production environments",
+   "year": 2016,
+   "date": "2016-11-01",
+   "venue": "FSE",
+   "venue_full": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+   "authors": [
+    {
+     "name": "Chung Hwan Kim"
+    },
+    {
+     "name": "Junghwan Rhee"
+    },
+    {
+     "name": "Kyu Hyoung Lee"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    },
+    {
+     "name": "Dongyan Xu"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/2950290.2950347",
+   "url": "https://doi.org/10.1145/2950290.2950347",
+   "pdf": "https://dl.acm.org/ft_gateway.cfm?id=2950347&type=pdf"
+  },
+  {
+   "title": "Automatically learning shape specifications",
+   "year": 2016,
+   "date": "2016-06-02",
+   "venue": "PLDI",
+   "venue_full": "ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "He Zhu"
+    },
+    {
+     "name": "Gustavo Petri"
+    },
+    {
+     "name": "Suresh Jagannathan",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "suresh"
+   ],
+   "doi": "10.1145/2908080.2908125",
+   "url": "https://doi.org/10.1145/2908080.2908125",
+   "pdf": "https://dl.acm.org/ft_gateway.cfm?id=2908125&type=pdf"
+  },
+  {
+   "title": "IntEQ: recognizing benign integer overflows via equivalence checking across multiple precisions",
+   "year": 2016,
+   "date": "2016-05-14",
+   "venue": "ICSE",
+   "venue_full": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+   "authors": [
+    {
+     "name": "Hao Sun"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    },
+    {
+     "name": "Yunhui Zheng"
+    },
+    {
+     "name": "Qingkai Zeng"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/2884781.2884820",
+   "url": "https://doi.org/10.1145/2884781.2884820"
+  },
+  {
+   "title": "LDX: Causality Inference by Lightweight Dual Execution",
+   "year": 2016,
+   "date": "2016-03-25",
+   "venue": "ASPLOS",
+   "venue_full": "International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Yonghwi Kwon"
+    },
+    {
+     "name": "Dohyeong Kim"
+    },
+    {
+     "name": "William Nick Sumner"
+    },
+    {
+     "name": "Kyungtae Kim"
+    },
+    {
+     "name": "Brendan Saltaformaggio"
+    },
+    {
+     "name": "Xiangyu Zhang",
+     "role": "faculty"
+    },
+    {
+     "name": "Dongyan Xu"
+    }
+   ],
+   "faculty": [
+    "xiangyu"
+   ],
+   "doi": "10.1145/2872362.2872395",
+   "url": "https://doi.org/10.1145/2872362.2872395"
+  },
+  {
+   "title": "Have abstraction and eat performance, too: optimized heterogeneous computing with parallel patterns",
+   "year": 2016,
+   "date": "2016-02-29",
+   "venue": "CGO",
+   "venue_full": "Proceedings of the CGO/Proceedings of the ... CGO",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Kevin J. Brown"
+    },
+    {
+     "name": "HyoukJoong Lee"
+    },
+    {
+     "name": "Tiark Rompf",
+     "role": "faculty"
+    },
+    {
+     "name": "Arvind K. Sujeeth"
+    },
+    {
+     "name": "Christopher De"
+    },
+    {
+     "name": "Christopher R. Aberger"
+    },
+    {
+     "name": "Kunle Olukotun"
+    }
+   ],
+   "faculty": [
+    "tiark"
+   ],
+   "doi": "10.1145/2854038.2854042",
+   "url": "https://doi.org/10.1145/2854038.2854042"
+  },
+  {
+   "title": "SPIRIT: a runtime system for distributed irregular tree applications",
+   "year": 2016,
+   "date": "2016-02-27",
+   "venue": "PPoPP",
+   "venue_full": "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Nikhil Hegde",
+     "role": "student"
+    },
+    {
+     "name": "Jianqiao Liu"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1145/2851141.2851177",
+   "url": "https://doi.org/10.1145/2851141.2851177"
+  },
+  {
+   "title": "Hybrid CPU-GPU scheduling and execution of tree traversals",
+   "year": 2016,
+   "date": "2016-02-27",
+   "venue": "PPoPP",
+   "venue_full": "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Jianqiao Liu"
+    },
+    {
+     "name": "Nikhil Hegde",
+     "role": "student"
+    },
+    {
+     "name": "Milind Kulkarni",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "milind"
+   ],
+   "doi": "10.1145/2851141.2851174",
+   "url": "https://doi.org/10.1145/2851141.2851174",
+   "pdf": "https://dl.acm.org/doi/pdf/10.1145/2851141.2851174"
+  },
+  {
+   "title": "High performance model based image reconstruction",
+   "year": 2016,
+   "date": "2016-02-27",
+   "venue": "PPoPP",
+   "venue_full": "ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming",
+   "sigplan": true,
+   "authors": [
+    {
+     "name": "Xiao Wang"
+    },
+    {
+     "name": "Amit Sabne"
+    },
+    {
+     "name": "Sherman J. Kisner"
+    },
+    {
+     "name": "Anand Raghunathan"
+    },
+    {
+     "name": "Charles Addison Bouman"
+    },
+    {
+     "name": "Samuel Pratt Midkiff",
+     "role": "faculty"
+    }
+   ],
+   "faculty": [
+    "midkiff"
+   ],
+   "doi": "10.1145/2851141.2851163",
+   "url": "https://doi.org/10.1145/2851141.2851163"
+  },
+  {
+   "title": "Verifying Custom Synchronization Constructs Using Higher-Order Separation Logic",
+   "year": 2016,
+   "date": "2016-01-04",
+   "venue": "TOPLAS",
+   "venue_full": "ACM Transactions on Programming Languages and Systems",
+   "authors": [
+    {
+     "name": "Mike Dodds"
+    },
+    {
+     "name": "Suresh Jagannathan",
+     "role": "faculty"
+    },
+    {
+     "name": "Matthew J. Parkinson"
+    },
+    {
+     "name": "Kasper Svendsen"
+    },
+    {
+     "name": "Lars Birkedal"
+    }
+   ],
+   "faculty": [
+    "suresh"
+   ],
+   "doi": "10.1145/2818638",
+   "url": "https://doi.org/10.1145/2818638",
+   "pdf": "http://cs.au.dk/~birke/papers/futureproof.pdf"
+  }
+ ]
+}
