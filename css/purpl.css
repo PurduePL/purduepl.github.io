@@ -698,6 +698,13 @@ div.wrapper h1 {
   background-color: #e4dce7
 }
 
+.seminar-soon {
+  font-size: 20px; /* same as the semester headings */
+  line-height: 1.2;
+  margin-top: -4px;
+  padding: 0;
+}
+
 /* Past talks, one collapsible section per semester. */
 .seminar-semester summary {
   color: #5f1c7a;
@@ -747,6 +754,52 @@ div.wrapper h1 {
   white-space: nowrap;
 }
 
+/* Titles that open their talk's details under the row (assets/js/seminars.js). */
+.post-link.expandable::before {
+  content: "\25B8";
+  display: inline-block;
+  margin-right: 5px;
+}
+
+.post-link.expandable[aria-expanded="true"]::before {
+  transform: rotate(90deg);
+}
+
+.seminar-table .seminar-details td {
+  background-color: #faf7fb;
+  padding: 16px 20px;
+  width: auto;
+}
+
+/* The cell's own padding is enough space at the bottom. */
+.seminar-details .prose {
+  margin-bottom: 0;
+}
+
+.seminar-details .talk-time {
+  display: block;
+  margin-bottom: 0.8em;
+}
+
+.prose .talk-permalink {
+  line-height: 1;
+  margin-top: 0.8em;
+}
+
+.talk-permalink a {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237a259a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7'/%3E%3Cpath d='M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7'/%3E%3C/svg%3E") center / 18px no-repeat;
+  display: block;
+  height: 26px;
+  margin: 0 -4px -4px auto; /* line the icon, not its click area, up with the text */
+  opacity: 0.75;
+  width: 26px;
+}
+
+.talk-permalink a:hover,
+.talk-permalink a:focus-visible {
+  opacity: 1;
+}
+
 /* Four columns of speaker names and titles cannot fit a phone, so each row stacks. */
 @media only screen and (max-width: 700px) {
   .seminar-table,
@@ -785,6 +838,16 @@ div.wrapper h1 {
 
   .seminar-table td:nth-child(4) {
     font-size: 14px;
+  }
+
+  .seminar-table .seminar-details td {
+    grid-column: 1 / -1;
+    padding: 4px;
+  }
+
+  .seminar-table .seminar-details {
+    background-color: #faf7fb;
+    margin-top: -9px; /* meet the talk's own box above */
   }
 }
 

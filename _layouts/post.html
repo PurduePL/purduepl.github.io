@@ -11,7 +11,7 @@ layout: default
       {% assign curDate = site.time | date: '%s' | minus: 86400 | date: '%s' %}
       {% assign startDate = page.date | date: '%s' %}
       {% if startDate >= curDate %}
-        {% if page.time %}{{ page.time }}<br>{% endif %}
+        {% if page.time %}<span class="talk-time">{{ page.time }}</span><br>{% endif %}
         {% unless page.vc_link and page.location == "Zoom" %}{{ page.location }}{% endunless %}
         {% if page.vc_link %}<a class="zoom-badge" href="{{ page.vc_link }}" title="Join on Zoom">Zoom</a>{% endif %}
       {% endif %}

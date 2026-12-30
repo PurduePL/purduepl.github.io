@@ -6,15 +6,27 @@ page_title: Seminars
 {% assign cutoff = site.time | date: "%s" | minus: 86400 %}
 <div class="container" id="seminars-container">
   <h1 class="page-heading">Upcoming Seminars</h1>
-  <table class="seminar-table">
-    {% include seminar_head.html %}
-    <tbody>
+  {% capture upcoming %}
     {% for talk in site.seminars %}
       {% assign when = talk.date | date: "%s" | plus: 0 %}
       {% if when >= cutoff %}{% include seminar_row.html talk=talk upcoming=true %}{% endif %}
     {% endfor %}
+  {% endcapture %}
+  {% if upcoming contains "<tr" %}
+  <table class="seminar-table">
+    {% include seminar_head.html %}
+    <tbody>
+    {{ upcoming }}
     </tbody>
   </table>
+  {% else %}
+  {% comment %} Name the semester being planned: spring from November, fall from May. {% endcomment %}
+  {% assign month = site.time | date: "%m" | plus: 0 %}
+  {% assign year = site.time | date: "%Y" | plus: 0 %}
+  {% assign term = "Spring" %}
+  {% if month > 10 %}{% assign year = year | plus: 1 %}{% elsif month > 4 %}{% assign term = "Fall" %}{% endif %}
+  <p class="seminar-soon">{{ term }} {{ year }} lineup coming soon!</p>
+  {% endif %}
 
   <h1 class="page-heading">Past Seminars</h1>
   {% comment %}
@@ -51,3 +63,4 @@ page_title: Seminars
   </details>
   {% endif %}
 </div>
+<script src="{{ site.baseurl }}/assets/js/seminars.js" defer></script>
