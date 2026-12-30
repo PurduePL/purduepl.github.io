@@ -2,156 +2,65 @@
 layout: default
 page_title: Seminars
 ---
-<div class="container" id="joinus-container">
+{% comment %} A talk stays under Upcoming until the day after it is given. {% endcomment %}
+{% assign cutoff = site.time | date: "%s" | minus: 86400 %}
+<div class="container" id="seminars-container">
   <h1 class="page-heading">Upcoming Seminars</h1>
-  <div class="overflow-x">
-  <table id="seminar-schedule">
-    <thead>
-      <tr>
-        <th>Date</th>
-        <th>Speaker</th>
-        <th>Title</th>
-        <th>Location</th>
-      </tr>
-    </thead>
-    <tbody>
-    {% assign curDate = site.time | date: '%s' | minus: 86400 | date:'%s' %}
-    {% for post in site.seminars %}
-    {% assign postStartDate = post.date | date: '%s' %}
-    {% if postStartDate >= curDate%}
-    <tr {% if post.invited %} class="invited" {% endif %}>
-      <td>
-        <time datetime="{{ post.date | date: "%Y-%m-%d" }}">
-          {{ post.date | date: "%b %d" }}
-        </time>
-      </td>
-      <td>
-        {{ post.speaker }} {% if post.invited %}<span class="invited-badge">Invited</span>{% endif %}
-      </td>
-      <td>
-        {% if post.link_abstract %}
-        <a class="post-link" href="{{ post.url }}">
-          {{ post.title }}
-        </a>
-        {% else %}
-        {{ post.title }}
-        {% endif %}
-      </td>
-      <td>
-        {{ post.location }}
-        {% if post.vc_link %}
-        (<a href="{{ post.vc_link }}">join</a>)
-        {% endif %}
-      </td>
-    </tr>
-    {% endif %}
+  {% capture upcoming %}
+    {% for talk in site.seminars %}
+      {% assign when = talk.date | date: "%s" | plus: 0 %}
+      {% if when >= cutoff %}{% include seminar_row.html talk=talk upcoming=true %}{% endif %}
     {% endfor %}
-  </tbody>
+  {% endcapture %}
+  {% if upcoming contains "<tr" %}
+  <table class="seminar-table">
+    {% include seminar_head.html %}
+    <tbody>
+    {{ upcoming }}
+    </tbody>
   </table>
-  </div>
+  {% else %}
+  {% comment %} Name the semester being planned: spring from November, fall from May. {% endcomment %}
+  {% assign month = site.time | date: "%m" | plus: 0 %}
+  {% assign year = site.time | date: "%Y" | plus: 0 %}
+  {% assign term = "Spring" %}
+  {% if month > 10 %}{% assign year = year | plus: 1 %}{% elsif month > 4 %}{% assign term = "Fall" %}{% endif %}
+  <p class="seminar-soon">{{ term }} {{ year }} lineup coming soon!</p>
+  {% endif %}
 
   <h1 class="page-heading">Past Seminars</h1>
-  <table id="seminar-schedule">
-    <thead>
-      <tr>
-        <th>Date</th>
-        <th>Speaker</th>
-        <th>Title</th>
-        <th>Location</th>
-      </tr>
-    </thead>
-    <tbody>
-    {% assign curDate = site.time | date: '%s' | minus: 86400 | date:'%s' %}
-    {% assign academicYearStart = site.time | date: '%Y' | to_integer %}
-    {% assign month = site.time | date: '%m' | to_integer %}
-    {% if month < 8 %}{% assign academicYearStart = academicYearStart | minus: 1 %}{% endif %}
-    {% for post in site.seminars reversed %}
-    {% assign postStartDate = post.date | date: '%s' %}
-    {% assign postYear = post.date | date: '%Y' | to_integer %}
-    {% assign postMonth = post.date | date: '%m' | to_integer %}
-    {% assign inAcademicYear = false %}
-    {% if postYear == academicYearStart and postMonth >= 8 %}{% assign inAcademicYear = true %}{% endif %}
-    {% if postYear > academicYearStart %}{% assign inAcademicYear = true %}{% endif %}
-    {% if postStartDate < curDate and inAcademicYear %} <tr {% if post.invited %} class="invited" {% endif %}>
-        <td>
-          <time datetime="{{ post.date | date: "%Y-%m-%d" }}">
-            {{ post.date | date: "%b %d" }}
-          </time>
-        </td>
-        <td>
-          {{ post.speaker }} {% if post.invited %}<span class="invited-badge">Invited</span>{% endif %}
-        </td>
-        <td>
-          {% if post.link_abstract %}
-          <a class="post-link" href="{{ post.url }}">
-            {{ post.title }}
-          </a>
-          {% else %}
-          {{ post.title }}
-          {% endif %}
-        </td>
-        <td>
-          {{ post.location }}
-        </td>
-        </tr>
-        {% endif %}
-        {% endfor %}
-  </tbody>
+  {% comment %}
+    One collapsible section per semester, newest first and open. Fall starts in
+    August; summer talks count as spring. Talks run newest to oldest, so a new
+    section starts when the semester changes.
+  {% endcomment %}
+  {% assign section = nil %}
+  {% for talk in site.seminars reversed %}
+    {% assign when = talk.date | date: "%s" | plus: 0 %}
+    {% if when < cutoff %}
+      {% assign month = talk.date | date: "%m" | plus: 0 %}
+      {% if month < 8 %}{% assign term = "Spring" %}{% else %}{% assign term = "Fall" %}{% endif %}
+      {% assign semester = talk.date | date: "%Y" | prepend: " " | prepend: term %}
+      {% if semester != section %}
+        {% if section %}
+    </tbody>
   </table>
-
-
-</div>
-
-
-<div class="container" id="joinus-container">
-  <button id="table-collapse-btn" class="center" aria-label="Show older seminars" style="background: none; border: none; cursor: pointer; padding: 0;">
-    <img id="table-collapse-img" src="assets/maximize.webp" alt="Show older seminars" decoding="async">
-  </button>
-  <table id="seminar-schedule-old">
-    <thead>
-      <tr>
-        <th>Date</th>
-        <th>Speaker</th>
-        <th>Title</th>
-        <th>Location</th>
-      </tr>
-    </thead>
-    <tbody>
-    {% assign academicYearStart = site.time | date: '%Y' | to_integer %}
-    {% assign month = site.time | date: '%m' | to_integer %}
-    {% if month < 8 %}{% assign academicYearStart = academicYearStart | minus: 1 %}{% endif %}
-    {% for post in site.seminars reversed %}
-    {% assign postYear = post.date | date: '%Y' | to_integer %}
-    {% assign postMonth = post.date | date: '%m' | to_integer %}
-    {% assign inAcademicYear = false %}
-    {% if postYear == academicYearStart and postMonth >= 8 %}{% assign inAcademicYear = true %}{% endif %}
-    {% if postYear > academicYearStart %}{% assign inAcademicYear = true %}{% endif %}
-    {% unless inAcademicYear %} <tr {% if post.invited %}
-      class="invited" {% endif %}>
-      <td>
-        <time datetime="{{ post.date | date: "%Y-%m-%d" }}">
-          {{ post.date | date: "'%y %b %d" }}
-        </time>
-      </td>
-      <td>
-        {{ post.speaker }} {% if post.invited %}<span class="invited-badge">Invited</span>{% endif %}
-      </td>
-      <td>
-        {% if post.link_abstract %}
-        <a class="post-link" href="{{ post.url }}">
-          {{ post.title }}
-        </a>
-        {% else %}
-        {{ post.title }}
+  </details>
         {% endif %}
-      </td>
-      <td>
-        {{ post.location }}
-      </td>
-      </tr>
-      {% endunless %}
-      {% endfor %}
-  </tbody>
+  <details class="seminar-semester"{% unless section %} open{% endunless %}>
+  <summary>{{ semester }}</summary>
+  <table class="seminar-table">
+    {% include seminar_head.html %}
+    <tbody>
+        {% assign section = semester %}
+      {% endif %}
+      {% include seminar_row.html talk=talk %}
+    {% endif %}
+  {% endfor %}
+  {% if section %}
+    </tbody>
   </table>
-
+  </details>
+  {% endif %}
 </div>
+<script src="{{ site.baseurl }}/assets/js/seminars.js" defer></script>

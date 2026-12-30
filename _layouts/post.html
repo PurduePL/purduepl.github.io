@@ -3,7 +3,7 @@ layout: default
 ---
 <div class="container" id="joinus-container">
   <h1 class="page-heading">{{ page.title }}</h1>
-  <div class="post-content">
+  <div class="prose">
 
     <div class="abstract-header">
       {{ page.speaker }}<br>
@@ -11,11 +11,9 @@ layout: default
       {% assign curDate = site.time | date: '%s' | minus: 86400 | date: '%s' %}
       {% assign startDate = page.date | date: '%s' %}
       {% if startDate >= curDate %}
-        {% if page.time %}{{ page.time }}<br>{% endif %}
-        {% if page.location %}
-          {{ page.location }}
-          {% if page.vc_link %} (<a href="{{ page.vc_link }}">join in</a>){% endif %}
-        {% endif %}
+        {% if page.time %}<span class="talk-time">{{ page.time }}</span><br>{% endif %}
+        {% unless page.vc_link and page.location == "Zoom" %}{{ page.location }}{% endunless %}
+        {% if page.vc_link %}<a class="zoom-badge" href="{{ page.vc_link }}" title="Join on Zoom">Zoom</a>{% endif %}
       {% endif %}
     </div>
 
