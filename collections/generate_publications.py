@@ -5,8 +5,9 @@ diff of _data/publications.json and commit it. The site only ever reads that
 committed file; nothing contacts OpenAlex when the site builds or is viewed.
 
 Each faculty file in _professors/ lists its OpenAlex author IDs on an
-`openalex:` line. (DBLP would be the natural source, but it answers scripts
-with a bot-check page.) OpenAlex splits some people into several author
+`openalex:` line, as do former faculty in _alumni/ (with `degree: "Prof"`). A
+file without that line is skipped. (DBLP would be the natural source, but it
+answers scripts with a bot-check page.) OpenAlex splits some people into several author
 records and merges others with unrelated people who share their name, so:
 
   * list every record that is really the faculty member, and
@@ -19,10 +20,17 @@ for ACM papers, from Crossref, which registers ACM-hosted artifacts: any
 software or dataset whose title contains a listed paper's title can be its
 artifact link. (Artifacts are often credited to students alone, so they can't
 be found through the faculty.) An arXiv preprint with a paper's title becomes
-its arXiv link.
+its arXiv link. Searching is slow, so each run reuses the last run's artifacts
+and searches only for new papers and recent ones that had none;
+--refresh-artifacts searches for them all again.
+
+Only papers at INCLUDED_VENUES, below, are listed. The script prints the venues
+it left out, so a missing paper is easy to trace.
+
+ACM's artifact badges have to be added by hand, as no public source lists them.
 Hand-added links (artifacts, slides, video, awards, ACM badges) live in
-_data/publication_extras.yml,
-which the page reads directly, so this script never touches it.
+_data/publication_extras.yml, which the page reads directly, so this script
+never touches it.
 
 Run from collections/:  python3 generate_publications.py [--since YEAR] [--refresh-artifacts]
 Set OPENALEX_API_KEY to use your own OpenAlex key; without one, requests share
