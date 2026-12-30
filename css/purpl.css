@@ -509,30 +509,32 @@ div.content pre {
   max-width: 100%;
 }
 
-/* Same text size as the front page; headings and spacing below scale with it. */
-#joinus-info {
+/* Running text: the Join Us page and each talk or news post. Same text size as
+   the front page; headings and spacing below scale with it. */
+.prose {
   font-size: 16px;
   margin-bottom: 1.2em;
 }
 
 /* Headings set the spacing here, so drop the padding p and li have elsewhere;
    otherwise the gap depends on whether a paragraph or a list is next to them. */
-#joinus-info p,
-#joinus-info li {
+.prose p,
+.prose li {
   padding: 0;
 }
 
-#joinus-info h2 {
+.prose h2 {
   color: #5f1c7a;
   font-size: 1.3em;
   font-weight: 600;
-  margin: 1.4em 0 0.55em;
+  line-height: 1.2;
+  margin: 1.3em 0 0.5em;
   width: fit-content;
   min-width: 50%;
 }
 
 /* Line under each heading: half the column, or the heading's width if longer. */
-#joinus-info h2::after {
+.prose h2::after {
   content: "";
   display: block;
   height: 2px;
@@ -541,24 +543,32 @@ div.content pre {
 }
 
 /* The site's font has no bold face on macOS, so thicken bold text a little. */
-#joinus-info strong {
+.prose strong {
   -webkit-text-stroke: 0.4px currentColor;
 }
 
-#joinus-info ul {
+.prose ul,
+.prose ol {
   list-style: disc;
   margin: 0 0 0 1.2em;
 }
 
-#joinus-info p + p {
+.prose ol {
+  list-style: decimal;
+}
+
+.prose p + p,
+.prose ul + p,
+.prose ol + p {
   margin-top: 0.8em;
 }
 
-#joinus-info p + ul {
+.prose p + ul,
+.prose p + ol {
   margin-top: 0.6em;
 }
 
-#joinus-info li + li {
+.prose li + li {
   margin-top: 0.4em;
 }
 
@@ -598,9 +608,8 @@ table td {
 }
 
 div.abstract-header {
-  font-size: 22px;
-  margin-bottom: 10px;
-  margin-top: 20px
+  line-height: 1.5;
+  margin-bottom: 1em;
 }
 
 ul.photo-list img,
@@ -666,39 +675,43 @@ div.wrapper h1 {
   margin-top: 20pt;
 }
 
-#seminar-schedule {
-  margin-bottom: 20pt;
-}
-
-#seminar-schedule td:nth-child(1) { width: 11%; }
-#seminar-schedule td:nth-child(2) { width: 30%; }
-#seminar-schedule td:nth-child(3) { width: 38%; }
-#seminar-schedule td:nth-child(4) { width: 21%; }
-
-#seminar-schedule-old td:nth-child(1) { width: 16%; }
-#seminar-schedule-old td:nth-child(2) { width: 30%; }
-#seminar-schedule-old td:nth-child(3) { width: 38%; }
-#seminar-schedule-old td:nth-child(4) { width: 21%; }
-
-#seminar-schedule,
-#seminar-schedule-old {
+.seminar-table {
   border: solid;
   border-width: 1px;
   font-size: 16px;
-  margin: auto;
+  margin: 0 0 20pt;
   width: 100%
 }
 
-#seminar-schedule td,
-#seminar-schedule-old td {
+.seminar-table td {
   border: solid;
   border-width: 1px;
   padding: 8px
 }
 
-#seminar-schedule tr.invited,
-#seminar-schedule-old tr.invited {
+.seminar-table td:nth-child(1) { width: 11%; }
+.seminar-table td:nth-child(2) { width: 30%; }
+.seminar-table td:nth-child(3) { width: 38%; }
+.seminar-table td:nth-child(4) { width: 21%; }
+
+.seminar-table tr.invited {
   background-color: #e4dce7
+}
+
+/* Past talks, one collapsible section per semester. */
+.seminar-semester summary {
+  color: #5f1c7a;
+  cursor: pointer;
+  font-size: 20px;
+  padding: 8px 0;
+}
+
+.seminar-semester summary:hover {
+  color: #7a259a;
+}
+
+.seminar-semester:not([open]) {
+  border-bottom: 1px solid #e0d4e6;
 }
 
 .invited-badge,
@@ -722,46 +735,34 @@ div.wrapper h1 {
   margin-left: 0;
 }
 
-/* Talk pages set the details in larger text. */
-.abstract-header .zoom-badge {
-  font-size: 14px;
-}
-
 .zoom-badge:hover {
   background-color: #7a259a;
   color: #fff;
 }
 
-#seminar-schedule time,
-#seminar-schedule-old time {
+.seminar-table time {
   color: #7a259a;
   font-size: 16px;
-  font-weight: 700
+  font-weight: 700;
+  white-space: nowrap;
 }
 
 /* Four columns of speaker names and titles cannot fit a phone, so each row stacks. */
 @media only screen and (max-width: 700px) {
-  #seminar-schedule,
-  #seminar-schedule-old,
-  #seminar-schedule thead,
-  #seminar-schedule-old thead,
-  #seminar-schedule tbody,
-  #seminar-schedule-old tbody {
+  .seminar-table,
+  .seminar-table tbody {
     display: block;
   }
 
-  #seminar-schedule,
-  #seminar-schedule-old {
+  .seminar-table {
     border: none;
   }
 
-  #seminar-schedule thead,
-  #seminar-schedule-old thead {
+  .seminar-table thead {
     display: none;
   }
 
-  #seminar-schedule tr,
-  #seminar-schedule-old tr {
+  .seminar-table tr {
     display: grid;
     grid-template-columns: auto 1fr;
     gap: 2px 10px;
@@ -771,28 +772,18 @@ div.wrapper h1 {
     margin-bottom: 8px;
   }
 
-  #seminar-schedule td:nth-child(1),
-  #seminar-schedule td:nth-child(2),
-  #seminar-schedule td:nth-child(3),
-  #seminar-schedule td:nth-child(4),
-  #seminar-schedule-old td:nth-child(1),
-  #seminar-schedule-old td:nth-child(2),
-  #seminar-schedule-old td:nth-child(3),
-  #seminar-schedule-old td:nth-child(4) {
+  .seminar-table td:nth-child(n) {
     width: auto;
     border: none;
     padding: 0;
   }
 
-  #seminar-schedule td:nth-child(3),
-  #seminar-schedule td:nth-child(4),
-  #seminar-schedule-old td:nth-child(3),
-  #seminar-schedule-old td:nth-child(4) {
+  .seminar-table td:nth-child(3),
+  .seminar-table td:nth-child(4) {
     grid-column: 1 / -1;
   }
 
-  #seminar-schedule td:nth-child(4),
-  #seminar-schedule-old td:nth-child(4) {
+  .seminar-table td:nth-child(4) {
     font-size: 14px;
   }
 }

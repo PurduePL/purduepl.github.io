@@ -1,0 +1,11 @@
+{%- comment -%} One row of a seminar table. Pass talk; pass upcoming=true to show the Zoom link. {%- endcomment -%}
+{%- assign talk = include.talk -%}
+<tr{% if talk.invited %} class="invited"{% endif %}>
+  <td><time datetime="{{ talk.date | date: "%Y-%m-%d" }}">{{ talk.date | date: "%b %d" }}</time></td>
+  <td>{{ talk.speaker }} {% if talk.invited %}<span class="invited-badge">Invited</span>{% endif %}</td>
+  <td>{% if talk.link_abstract %}<a class="post-link" href="{{ talk.url }}">{{ talk.title }}</a>{% else %}{{ talk.title }}{% endif %}</td>
+  <td>
+    {% unless include.upcoming and talk.vc_link and talk.location == "Zoom" %}{{ talk.location }}{% endunless %}
+    {% if include.upcoming and talk.vc_link %}<a class="zoom-badge" href="{{ talk.vc_link }}" title="Join on Zoom">Zoom</a>{% endif %}
+  </td>
+</tr>
